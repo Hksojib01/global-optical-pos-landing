@@ -1,0 +1,1056 @@
+<!doctype html>
+<html lang="bn">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="Global Optical POS — the POS built only for optical shops. Frame + lens + family order on one bill, prescription history, lens-power stock and reports. 14-day free trial, then ৳1,000/30 days or ৳10,000/365 days. বাংলা · English · العربية, 72 countries." />
+    <link rel="canonical" href="https://hksojib01.github.io/global-optical-pos-landing/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Global Optical POS" />
+    <meta property="og:title" content="Global Optical POS — Point of Sale Built for Optical Shops" />
+    <meta property="og:description" content="Frame + lens + family order on one bill. Prescription, lens-power stock, dues &amp; reports. 14-day free trial, then ৳1,000/30 days or ৳10,000/365 days." />
+    <meta property="og:url" content="https://hksojib01.github.io/global-optical-pos-landing/" />
+    <meta property="og:image" content="https://global-optical-pos.vercel.app/assets/hero-shop.webp" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Global Optical POS — Point of Sale Built for Optical Shops" />
+    <meta name="twitter:description" content="The POS built only for optical shops. 14-day free trial, then ৳1,000/30 days or ৳10,000/365 days. বাংলা · English · العربية." />
+    <meta name="twitter:image" content="https://global-optical-pos.vercel.app/assets/hero-shop.webp" />
+    <link rel="icon" href="data:," />
+    <title>Global Optical POS — Point of Sale Built for Optical Shops</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@600;700;800&family=Noto+Sans+Bengali:wght@400;600;700;800&family=Noto+Sans+Arabic:wght@400;600;700;800&display=swap" rel="stylesheet" />
+    <style>
+      button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2rem; }
+
+      :root {
+        --bg: #f2f8ff;
+        --bg-soft: #e7f2fe;
+        --surface: #ffffff;
+        --surface-2: #eef6ff;
+        --ink: #0a2540;
+        --ink-2: #33526e;
+        --muted: #5b7a94;
+        --line: #d3e6f7;
+        --blue: #1668d8;
+        --blue-strong: #0d53b8;
+        --blue-soft: #dcecfc;
+        --teal: #0e9f8a;
+        --amber: #e8930c;
+        --navy-band: #0a2540;
+        --navy-band-ink: #eaf4ff;
+        --navy-band-muted: #a9c8e8;
+        --shadow: 0 18px 44px rgba(10, 37, 64, 0.10);
+        --shadow-sm: 0 6px 20px rgba(10, 37, 64, 0.07);
+        --radius: 18px;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #07182c;
+          --bg-soft: #0a2138;
+          --surface: #0d2742;
+          --surface-2: #10304f;
+          --ink: #eaf4ff;
+          --ink-2: #bcd6f2;
+          --muted: #8fb0cd;
+          --line: #1d4066;
+          --blue: #4d9bf5;
+          --blue-strong: #7db8fa;
+          --blue-soft: #14365c;
+          --teal: #2cc4ab;
+          --amber: #f5b04c;
+          --navy-band: #04101f;
+          --navy-band-ink: #eaf4ff;
+          --navy-band-muted: #8fb0cd;
+          --shadow: 0 18px 44px rgba(0, 0, 0, 0.45);
+          --shadow-sm: 0 6px 20px rgba(0, 0, 0, 0.35);
+        }
+      }
+
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        font-family: "Manrope", "Noto Sans Bengali", "Noto Sans Arabic", system-ui, -apple-system, "Segoe UI", sans-serif;
+        background: var(--bg);
+        color: var(--ink);
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+      }
+      img { max-width: 100%; display: block; }
+      a { color: var(--blue); }
+      h1, h2, h3 { font-family: "Sora", "Manrope", "Noto Sans Bengali", "Noto Sans Arabic", system-ui, sans-serif; line-height: 1.15; margin: 0; letter-spacing: -0.01em; }
+      p { margin: 0; }
+
+      .wrap { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+
+      /* ---------- Header ---------- */
+      header {
+        position: sticky; top: 0; z-index: 50;
+        background: color-mix(in srgb, var(--bg) 88%, transparent);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        border-bottom: 1px solid var(--line);
+      }
+      .nav { display: flex; align-items: center; gap: 18px; min-height: 68px; }
+      .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); font-family: "Sora", sans-serif; font-weight: 800; font-size: 1.06rem; white-space: nowrap; }
+      .brand .mark { width: 36px; height: 36px; flex: none; border-radius: 10px; background: var(--blue); display: grid; place-items: center; }
+      .brand .mark svg { width: 22px; height: 22px; }
+      .nav-links { display: flex; gap: 6px; margin-inline-start: auto; }
+      .nav-links a { color: var(--ink-2); text-decoration: none; font-weight: 600; font-size: 0.95rem; padding: 10px 9px; border-radius: 10px; white-space: nowrap; }
+      .nav-links a:hover { color: var(--ink); background: var(--surface-2); }
+      .nav-cta { margin-inline-start: 4px; white-space: nowrap; flex: none; }
+      .menu-btn { display: none; margin-inline-start: auto; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; width: 44px; height: 44px; cursor: pointer; align-items: center; justify-content: center; }
+      .menu-btn svg { width: 22px; height: 22px; stroke: var(--ink); }
+
+      .btn {
+        display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+        font-weight: 700; font-size: 1rem; text-decoration: none;
+        padding: 13px 24px; border-radius: 12px; border: 1px solid transparent;
+        cursor: pointer; transition: transform 0.15s ease, background 0.15s ease, border-color 0.15s ease;
+        min-height: 48px;
+      }
+      .btn-primary { background: var(--blue); color: #fff; }
+      .btn-primary:hover { background: var(--blue-strong); }
+      .btn-ghost { background: var(--surface); color: var(--ink); border-color: var(--line); }
+      .btn-ghost:hover { border-color: var(--blue); color: var(--blue); }
+      .btn-sm { padding: 9px 18px; min-height: 44px; font-size: 0.95rem; }
+      .btn-whatsapp { background: #1da851; color: #fff; }
+      .btn-whatsapp:hover { background: #178a42; }
+      .btn-whatsapp svg { width: 20px; height: 20px; fill: currentColor; flex: none; }
+      .btn-facebook { background: #1877f2; color: #fff; }
+      .btn-facebook:hover { background: #1463cc; }
+      .btn-facebook svg { width: 20px; height: 20px; fill: currentColor; flex: none; }
+      .btn-outline-light { background: transparent; color: var(--navy-band-ink); border-color: rgba(234,244,255,0.45); }
+      .btn-outline-light:hover { border-color: #fff; color: #fff; }
+      .cta-actions { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+      .btn-nowrap { white-space: nowrap; }
+      .footer-contact { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; }
+      .footer-contact a { display: inline-flex; align-items: center; gap: 8px; color: var(--ink); font-weight: 700; text-decoration: none; }
+      .footer-contact a:hover { color: #178a42; }
+      .footer-contact svg { width: 20px; height: 20px; fill: #1da851; flex: none; }
+      .footer-contact svg.fb { fill: #1877f2; }
+      .footer-contact a.fb-link:hover { color: #1463cc; }
+      .footer-contact span { color: var(--muted); font-size: 0.93rem; }
+
+      /* ---------- Hero ---------- */
+      .hero { padding: 72px 0 84px; background: linear-gradient(180deg, var(--bg-soft), var(--bg)); overflow: hidden; }
+      .hero-grid { display: grid; grid-template-columns: 1.02fr 1fr; gap: 52px; align-items: center; }
+      .hero h1 { font-size: clamp(2.3rem, 4.6vw, 3.55rem); font-weight: 800; }
+      .hero h1 .accent { color: var(--blue); }
+      .hero .lede { margin-top: 20px; font-size: 1.16rem; color: var(--ink-2); max-width: 34rem; }
+      .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+      .hero-points { display: flex; flex-wrap: wrap; gap: 10px 22px; margin-top: 26px; color: var(--ink-2); font-weight: 600; font-size: 0.95rem; }
+      .hero-points span { display: inline-flex; align-items: center; gap: 7px; }
+      .hero-points svg { width: 17px; height: 17px; stroke: var(--teal); flex: none; }
+      .hero-art { border-radius: 24px; box-shadow: var(--shadow); border: 1px solid var(--line); overflow: hidden; background: var(--surface); }
+      .hero-art img { width: 100%; height: auto; }
+
+      /* ---------- Sections ---------- */
+      section { padding: 84px 0; }
+      .section-head { max-width: 44rem; margin-bottom: 44px; }
+      .section-head.center { margin-left: auto; margin-right: auto; text-align: center; }
+      .section-head h2 { font-size: clamp(1.75rem, 3.4vw, 2.5rem); font-weight: 700; }
+      .section-head p { margin-top: 14px; font-size: 1.08rem; color: var(--ink-2); }
+
+      .feature-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+      .feature {
+        background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+        padding: 28px 26px; box-shadow: var(--shadow-sm);
+      }
+      .feature .icon {
+        width: 50px; height: 50px; border-radius: 13px; background: var(--blue-soft);
+        display: grid; place-items: center; margin-bottom: 18px;
+      }
+      .feature .icon svg { width: 26px; height: 26px; stroke: var(--blue); fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+      .feature h3 { font-size: 1.14rem; font-weight: 700; margin-bottom: 9px; }
+      .feature p { color: var(--ink-2); font-size: 0.99rem; }
+
+      /* ---------- Split / dashboard ---------- */
+      .split { background: var(--surface); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+      .split-grid { display: grid; grid-template-columns: 1fr 1.05fr; gap: 56px; align-items: center; }
+      .split-art { border-radius: 24px; overflow: hidden; border: 1px solid var(--line); box-shadow: var(--shadow); }
+      .check-list { list-style: none; margin: 26px 0 0; padding: 0; display: grid; gap: 16px; }
+      .check-list li { display: flex; gap: 13px; align-items: flex-start; }
+      .check-list .tick { width: 26px; height: 26px; flex: none; border-radius: 50%; background: var(--blue-soft); display: grid; place-items: center; margin-top: 2px; }
+      .check-list .tick svg { width: 14px; height: 14px; stroke: var(--blue); stroke-width: 2.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .check-list strong { display: block; font-size: 1.02rem; }
+      .check-list span { color: var(--ink-2); font-size: 0.97rem; }
+
+      /* ---------- Steps ---------- */
+      .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; counter-reset: step; }
+      .step { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 30px 26px; box-shadow: var(--shadow-sm); }
+      .step .num {
+        width: 44px; height: 44px; border-radius: 50%; background: var(--blue); color: #fff;
+        font-family: "Sora", sans-serif; font-weight: 800; font-size: 1.15rem;
+        display: grid; place-items: center; margin-bottom: 18px;
+      }
+      .step h3 { font-size: 1.12rem; margin-bottom: 8px; }
+      .step p { color: var(--ink-2); font-size: 0.98rem; }
+
+      /* ---------- Global band ---------- */
+      .band { background: var(--navy-band); color: var(--navy-band-ink); }
+      .band .section-head h2 { color: var(--navy-band-ink); }
+      .band .section-head p { color: var(--navy-band-muted); }
+      .locale-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+      .locale { border: 1px solid rgba(169, 200, 232, 0.28); border-radius: var(--radius); padding: 24px 22px; background: rgba(255,255,255,0.04); }
+      .locale .icon { width: 44px; height: 44px; border-radius: 12px; background: rgba(77, 155, 245, 0.18); display: grid; place-items: center; margin-bottom: 14px; }
+      .locale .icon svg { width: 23px; height: 23px; stroke: #7db8fa; fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+      .locale h3 { font-size: 1.05rem; margin-bottom: 7px; color: var(--navy-band-ink); }
+      .locale p { color: var(--navy-band-muted); font-size: 0.95rem; }
+
+      /* ---------- Pricing ---------- */
+      .plans { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; max-width: 880px; margin: 0 auto; }
+      .plan { background: var(--surface); border: 1px solid var(--line); border-radius: 22px; padding: 34px 32px; box-shadow: var(--shadow-sm); }
+      .plan.featured { border: 2px solid var(--blue); box-shadow: var(--shadow); }
+      .plan .tag { display: inline-block; font-size: 0.8rem; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: var(--blue); background: var(--blue-soft); padding: 5px 12px; border-radius: 999px; margin-bottom: 16px; }
+      .plan h3 { font-size: 1.35rem; margin-bottom: 6px; }
+      .plan .price { font-family: "Sora", sans-serif; font-size: 2.1rem; font-weight: 800; margin: 10px 0 4px; }
+      .plan .price small { font-size: 0.95rem; font-weight: 600; color: var(--muted); font-family: "Manrope", sans-serif; }
+      .plan p.desc { color: var(--ink-2); font-size: 0.98rem; }
+      .plan ul { list-style: none; margin: 22px 0 26px; padding: 0; display: grid; gap: 11px; }
+      .plan ul li { display: flex; gap: 10px; align-items: flex-start; color: var(--ink-2); font-size: 0.97rem; }
+      .plan ul svg { width: 18px; height: 18px; stroke: var(--teal); flex: none; margin-top: 3px; stroke-width: 2.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .plan .btn { width: 100%; }
+      .plans-note { text-align: center; color: var(--muted); margin-top: 22px; font-size: 0.95rem; }
+
+      /* ---------- FAQ ---------- */
+      .faq { max-width: 780px; margin: 0 auto; display: grid; gap: 12px; }
+      .faq details { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 4px 22px; }
+      .faq summary { cursor: pointer; font-weight: 700; font-size: 1.02rem; padding: 16px 0; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 16px; min-height: 44px; }
+      .faq summary::-webkit-details-marker { display: none; }
+      .faq summary::after { content: "+"; font-size: 1.4rem; font-weight: 600; color: var(--blue); line-height: 1; flex: none; }
+      .faq details[open ] summary::after { content: "–"; }
+      .faq details p { color: var(--ink-2); padding: 0 0 18px; font-size: 0.98rem; }
+
+      /* ---------- CTA + footer ---------- */
+      .cta-band { background: var(--navy-band); color: var(--navy-band-ink); border-radius: 26px; padding: 56px 40px; text-align: center; }
+      .cta-band h2 { font-size: clamp(1.7rem, 3.4vw, 2.4rem); color: var(--navy-band-ink); }
+      .cta-band p { color: var(--navy-band-muted); margin: 14px auto 28px; max-width: 36rem; font-size: 1.05rem; }
+      .cta-band .btn-primary { background: var(--blue); }
+      footer { padding: 44px 0 52px; border-top: 1px solid var(--line); }
+      .footer-grid { display: flex; flex-wrap: wrap; gap: 20px 40px; align-items: flex-start; justify-content: space-between; }
+      footer .brand { font-size: 1rem; }
+      .footer-links { display: flex; flex-wrap: wrap; gap: 6px 4px; }
+      .footer-links a { color: var(--ink-2); text-decoration: none; font-weight: 600; font-size: 0.93rem; padding: 8px 10px; }
+      .footer-links a:hover { color: var(--blue); }
+      .footer-note { color: var(--muted); font-size: 0.9rem; margin-top: 18px; }
+
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        .btn { transition: none; }
+      }
+
+
+      /* ---------- Language toggle / focus / secondary links ---------- */
+      .lang-toggle { display: inline-flex; flex: none; background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 3px; gap: 2px; }
+      .lang-toggle button { border: 0; background: transparent; color: var(--ink-2); font: inherit; font-weight: 700; font-size: 0.86rem; padding: 6px 11px; border-radius: 999px; cursor: pointer; min-height: 36px; white-space: nowrap; }
+      .lang-toggle button.active { background: var(--blue); color: #fff; }
+      a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; border-radius: 6px; }
+      .text-link { display: inline-flex; align-items: center; gap: 7px; font-weight: 700; color: var(--ink-2); text-decoration: underline; text-underline-offset: 3px; padding: 10px 4px; }
+      .text-link:hover { color: #178a42; }
+      .text-link svg { width: 19px; height: 19px; fill: #1da851; flex: none; }
+      .cta-secondary { display: flex; flex-wrap: wrap; gap: 4px 26px; justify-content: center; margin-top: 16px; }
+      .cta-secondary a { color: var(--navy-band-muted); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; padding: 8px 2px; }
+      .cta-secondary a:hover { color: #fff; }
+
+      /* ---------- Price strip ---------- */
+      .price-strip { margin-top: 28px; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 16px 20px; display: flex; flex-wrap: wrap; gap: 4px 14px; align-items: baseline; box-shadow: var(--shadow-sm); max-width: 34rem; }
+      .price-strip strong { color: var(--blue); font-size: 1.06rem; }
+      .price-strip span { color: var(--ink-2); font-weight: 600; }
+
+      /* ---------- Phone screenshot ---------- */
+      .phone-wrap { display: grid; justify-items: center; gap: 14px; }
+      .phone { width: min(358px, 100%); background: #0a2540; border-radius: 46px; padding: 11px; box-shadow: 0 30px 60px rgba(10,37,64,0.28); }
+      .phone-screen { background: #f2f8ff; color: #0a2540; border-radius: 37px; overflow: hidden; font-family: "Noto Sans Bengali", "Manrope", sans-serif; line-height: 1.45; }
+      .phone-status { display: flex; justify-content: space-between; align-items: center; padding: 12px 22px 2px; font-size: 0.8rem; font-weight: 700; color: #33526e; }
+      .phone-status .dots { display: inline-flex; gap: 4px; align-items: center; }
+      .phone-status .dots i { width: 6px; height: 6px; border-radius: 50%; background: #9db9d4; display: block; }
+      .phone-status .dots i:last-child { width: 18px; border-radius: 3px; background: #33526e; }
+      .app-head { display: flex; align-items: center; gap: 10px; padding: 10px 18px 14px; }
+      .app-head .mark { width: 38px; height: 38px; flex: none; border-radius: 11px; background: #1668d8; display: grid; place-items: center; }
+      .app-head .mark svg { width: 23px; height: 23px; }
+      .app-head strong { display: block; font-size: 0.98rem; line-height: 1.25; }
+      .app-head span { font-size: 0.8rem; color: #5b7a94; font-weight: 600; }
+      .app-head .bell { margin-inline-start: auto; position: relative; width: 38px; height: 38px; border-radius: 50%; background: #fff; border: 1px solid #d3e6f7; display: grid; place-items: center; }
+      .app-head .bell svg { width: 19px; height: 19px; stroke: #33526e; fill: none; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+      .app-head .bell::after { content: ""; position: absolute; top: 8px; inset-inline-end: 9px; width: 8px; height: 8px; border-radius: 50%; background: #e8930c; border: 1.5px solid #fff; }
+      .app-body { padding: 0 16px 16px; display: grid; gap: 14px; }
+      .stat-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+      .stat { background: #fff; border: 1px solid #dbeaf9; border-radius: 16px; padding: 12px 14px; }
+      .stat span { display: block; font-size: 0.78rem; font-weight: 700; color: #5b7a94; }
+      .stat strong { display: block; font-size: 1.22rem; line-height: 1.3; }
+      .stat em { font-style: normal; font-size: 0.76rem; font-weight: 700; color: #0e9f8a; }
+      .stat em.warn { color: #e8930c; }
+      .new-sale { background: #1668d8; color: #fff; text-align: center; font-weight: 800; font-size: 1.08rem; padding: 15px; border-radius: 16px; box-shadow: 0 10px 22px rgba(22,104,216,0.30); }
+      .tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px 6px; }
+      .tile { display: grid; justify-items: center; gap: 6px; font-size: 0.74rem; font-weight: 700; color: #33526e; text-align: center; }
+      .tile .tic { width: 48px; height: 48px; border-radius: 15px; display: grid; place-items: center; }
+      .tile svg { width: 23px; height: 23px; fill: none; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+      .orders { background: #fff; border: 1px solid #dbeaf9; border-radius: 16px; padding: 6px 14px; }
+      .orders h4 { margin: 10px 0 4px; font-size: 0.86rem; }
+      .order { display: flex; align-items: center; gap: 10px; padding: 9px 0; border-top: 1px solid #eef4fb; }
+      .order .av { width: 34px; height: 34px; flex: none; border-radius: 50%; background: #dcecfc; color: #0d53b8; font-weight: 800; display: grid; place-items: center; font-size: 0.85rem; }
+      .order strong { display: block; font-size: 0.86rem; line-height: 1.3; }
+      .order span { font-size: 0.76rem; color: #5b7a94; font-weight: 600; }
+      .order .amt { margin-inline-start: auto; text-align: end; }
+      .order .amt strong { font-size: 0.9rem; }
+      .order .amt span { color: #0e9f8a; }
+      .order .amt span.due { color: #e8930c; }
+      .app-nav { display: grid; grid-template-columns: repeat(5, 1fr); background: #fff; border-top: 1px solid #dbeaf9; padding: 9px 6px 14px; }
+      .app-nav span { display: grid; justify-items: center; gap: 3px; font-size: 0.7rem; font-weight: 700; color: #7d9ab5; }
+      .app-nav svg { width: 21px; height: 21px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+      .app-nav .on { color: #1668d8; }
+      .phone-caption { color: var(--muted); font-size: 0.9rem; font-weight: 600; text-align: center; }
+      .bars { display: grid; grid-template-columns: repeat(7, 1fr); gap: 8px; align-items: end; height: 118px; background: #fff; border: 1px solid #dbeaf9; border-radius: 16px; padding: 16px 14px 10px; }
+      .bar { display: grid; justify-items: center; gap: 6px; font-size: 0.68rem; font-weight: 700; color: #7d9ab5; }
+      .bar i { display: block; width: 100%; max-width: 22px; border-radius: 6px 6px 3px 3px; background: #bcd9f7; }
+      .bar.hot i { background: #1668d8; }
+      .plans { grid-template-columns: repeat(3, 1fr); max-width: 1080px; }
+      @media (max-width: 960px) { .plans { grid-template-columns: 1fr; max-width: 520px; } }
+
+      /* ---------- Responsive ---------- */
+      @media (max-width: 960px) {
+        .hero-grid, .split-grid { grid-template-columns: 1fr; gap: 36px; }
+        .feature-grid { grid-template-columns: repeat(2, 1fr); }
+        .locale-grid { grid-template-columns: repeat(2, 1fr); }
+        .steps { grid-template-columns: 1fr; }
+        .hero { padding: 48px 0 60px; }
+        section { padding: 60px 0; }
+      }
+      @media (max-width: 720px) {
+        .nav-links, .nav-cta { display: none; }
+        .menu-btn { display: inline-flex; margin-inline-start: 0; }
+        .nav { gap: 10px; }
+        .brand { font-size: 0.92rem; gap: 7px; }
+        .brand .mark { width: 32px; height: 32px; }
+        .lang-toggle { margin-inline-start: auto; }
+        .lang-toggle button { padding: 5px 8px; font-size: 0.8rem; }
+        .wrap { padding: 0 16px; }
+        .nav-links.open {
+          display: flex; flex-direction: column; gap: 2px;
+          position: absolute; top: 68px; left: 0; right: 0;
+          background: var(--surface); border-bottom: 1px solid var(--line);
+          padding: 12px 16px 18px; box-shadow: var(--shadow-sm);
+        }
+        .nav-links.open a { padding: 12px; }
+        header .wrap { position: relative; }
+        .feature-grid, .locale-grid { grid-template-columns: 1fr; }
+        .cta-band { padding: 42px 24px; }
+        .hero-actions .btn { width: 100%; }
+        .cta-actions .btn { width: 100%; }
+        .cta-actions .btn-nowrap { font-size: 0.85rem; padding-left: 12px; padding-right: 12px; letter-spacing: -0.01em; }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="wrap">
+        <nav class="nav" aria-label="Main">
+          <a class="brand" href="#top" aria-label="Global Optical POS home">
+            <span class="mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="14" r="3.4"/><circle cx="17" cy="14" r="3.4"/><path d="M10.4 14c.5-.7 2.7-.7 3.2 0M3.6 13 2 9.5M20.4 13 22 9.5"/></svg>
+            </span>
+            Global Optical POS
+          </a>
+          <div class="nav-links" id="navLinks">
+            <a href="#features">Features</a>
+            <a href="#workflow">How it works</a>
+            <a href="#global">Global-ready</a>
+            <a href="#pricing">Pricing</a>
+            <a href="#faq">FAQ</a>
+            <a href="#contact">Contact</a>
+          </div>
+          <div class="lang-toggle" role="group" aria-label="Language / ভাষা / اللغة">
+            <button type="button" data-lang="bn" class="active" aria-pressed="true">বাংলা</button>
+            <button type="button" data-lang="en" aria-pressed="false">EN</button>
+            <button type="button" data-lang="ar" aria-pressed="false">العربية</button>
+          </div>
+          <a class="btn btn-primary btn-sm nav-cta" href="https://optical-pos.lovable.app">Start free trial</a>
+          <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- Hero -->
+      <div class="hero">
+        <div class="wrap hero-grid">
+          <div>
+            <h1>The POS built <span class="accent">only for optical shops</span> — not adapted for them.</h1>
+            <p class="lede">Global Optical POS handles the way eyewear actually sells: frames and lenses on one bill, family orders, prescription history, and stock that tracks every lens power — across one shop or many branches, in any country.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="https://optical-pos.lovable.app">Start your 14-day free trial</a>
+              <a class="text-link" href="https://wa.me/8801811018112?text=Hello%2C%20I%27m%20interested%20in%20Global%20Optical%20POS.%20Please%20share%20details%20about%20the%20free%20trial." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>Questions? Chat on WhatsApp</a>
+            </div>
+            <div class="hero-points">
+              <span><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 9.5 18 20 6.5"/></svg>No card needed to start</span>
+              <span><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Sign in with Google</span>
+              <span><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Web / PWA + Android</span>
+              <span><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 9.5 18 20 6.5"/></svg>বাংলা · English · العربية</span>
+            </div>
+            <div class="price-strip">
+              <strong>14-day free trial</strong>
+              <span>then ৳1,000 / 30 days or ৳10,000 / 365 days</span>
+            </div>
+          </div>
+          <div class="phone-wrap">
+            <div class="phone" role="img" aria-label="Global Optical POS app home screen in Bengali: today's sales, dues, a new sale button, feature tiles and bottom navigation">
+              <div class="phone-screen" lang="bn" dir="ltr" aria-hidden="true">
+                <div class="phone-status"><span>৯:৪১</span><span class="dots"><i></i><i></i><i></i><i></i></span></div>
+                <div class="app-head">
+                  <span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="14" r="3.4"/><circle cx="17" cy="14" r="3.4"/><path d="M10.4 14c.5-.7 2.7-.7 3.2 0M3.6 13 2 9.5M20.4 13 22 9.5"/></svg></span>
+                  <div><strong>Global Optical POS</strong><span>ঢাকা শাখা</span></div>
+                  <span class="bell"><svg viewBox="0 0 24 24"><path d="M6 16v-5a6 6 0 0 1 12 0v5l1.5 3h-15L6 16Z"/><path d="M10 21a2.2 2.2 0 0 0 4 0"/></svg></span>
+                </div>
+                <div class="app-body">
+                  <div class="stat-grid">
+                    <div class="stat"><span>আজকের বিক্রি</span><strong>৳১২,৪৫০</strong><em>১৪টি অর্ডার</em></div>
+                    <div class="stat"><span>বাকি আদায় বাকি</span><strong>৳৩,২০০</strong><em class="warn">৫ জন কাস্টমার</em></div>
+                    <div class="stat"><span>আজকের লাভ</span><strong>৳৪,৮৬০</strong><em>খরচ বাদে</em></div>
+                    <div class="stat"><span>কম স্টক</span><strong>৮টি আইটেম</strong><em class="warn">অর্ডার দরকার</em></div>
+                  </div>
+                  <div class="new-sale">+ নতুন বিক্রি</div>
+                  <div class="tiles">
+                    <span class="tile"><span class="tic" style="background:#dcecfc"><svg viewBox="0 0 24 24" stroke="#1668d8"><circle cx="10.5" cy="8" r="3.6"/><path d="M3.5 20c.8-3.6 3.6-5.4 7-5.4s6.2 1.8 7 5.4"/></svg></span>কাস্টমার</span>
+                    <span class="tile"><span class="tic" style="background:#d9f2ec"><svg viewBox="0 0 24 24" stroke="#0e9f8a"><path d="M4 8.5 12 4l8 4.5v7L12 20l-8-4.5v-7Z"/><path d="M4 8.5 12 13l8-4.5M12 13v7"/></svg></span>স্টক</span>
+                    <span class="tile"><span class="tic" style="background:#fdeeda"><svg viewBox="0 0 24 24" stroke="#e8930c"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10.5h18M7 15.5h4"/></svg></span>বাকি</span>
+                    <span class="tile"><span class="tic" style="background:#fde3e3"><svg viewBox="0 0 24 24" stroke="#d64545"><path d="M4 10a8 8 0 1 1-1 6"/><path d="M3 4v6h6"/></svg></span>রিটার্ন</span>
+                    <span class="tile"><span class="tic" style="background:#e6e0fb"><svg viewBox="0 0 24 24" stroke="#6c4fd8"><path d="M5 4h14v16H5z"/><path d="M8.5 9h7M8.5 12.5h7M8.5 16h4"/></svg></span>খরচ</span>
+                    <span class="tile"><span class="tic" style="background:#dcecfc"><svg viewBox="0 0 24 24" stroke="#1668d8"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg></span>রিপোর্ট</span>
+                    <span class="tile"><span class="tic" style="background:#d9f2ec"><svg viewBox="0 0 24 24" stroke="#0e9f8a"><circle cx="9" cy="8" r="3.4"/><path d="M2.5 20c.7-3.4 3.3-5.1 6.5-5.1s5.8 1.7 6.5 5.1M16 4.8a3.4 3.4 0 0 1 0 6.4"/></svg></span>স্টাফ</span>
+                    <span class="tile"><span class="tic" style="background:#fdeeda"><svg viewBox="0 0 24 24" stroke="#e8930c"><circle cx="7" cy="14" r="3.4"/><circle cx="17" cy="14" r="3.4"/><path d="M10.4 14c.5-.7 2.7-.7 3.2 0M3.6 13 2 9.5M20.4 13 22 9.5"/></svg></span>প্রেসক্রিপশন</span>
+                  </div>
+                  <div class="orders">
+                    <h4>সাম্প্রতিক অর্ডার</h4>
+                    <div class="order"><span class="av">র</span><div><strong>রহিম উদ্দিন</strong><span>ফ্রেম + লেন্স</span></div><div class="amt"><strong>৳৩,৫০০</strong><span>পরিশোধিত</span></div></div>
+                    <div class="order"><span class="av">ফ</span><div><strong>ফাতেমা বেগম</strong><span>পরিবারের অর্ডার · ৩ জন</span></div><div class="amt"><strong>৳৬,২০০</strong><span class="due">বাকি ৳১,০০০</span></div></div>
+                  </div>
+                </div>
+                <div class="app-nav">
+                  <span class="on"><svg viewBox="0 0 24 24"><path d="M4 11 12 4l8 7v9H4v-9Z"/></svg>হোম</span>
+                  <span><svg viewBox="0 0 24 24"><path d="M6 3h12l1 4H5l1-4Z"/><path d="M5 7v13h14V7"/></svg>বিক্রি</span>
+                  <span><svg viewBox="0 0 24 24"><circle cx="10.5" cy="8" r="3.6"/><path d="M3.5 20c.8-3.6 3.6-5.4 7-5.4s6.2 1.8 7 5.4"/></svg>কাস্টমার</span>
+                  <span><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg>রিপোর্ট</span>
+                  <span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.8v3M12 18.2v3M2.8 12h3M18.2 12h3M5.5 5.5l2.1 2.1M16.4 16.4l2.1 2.1M18.5 5.5l-2.1 2.1M7.6 16.4l-2.1 2.1"/></svg>সেটিংস</span>
+                </div>
+              </div>
+            </div>
+            <p class="phone-caption">The real app home screen — in Bengali, the way your staff will use it</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Features -->
+      <section id="features">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <h2>Everything an optical shop runs on, in one place</h2>
+            <p>Generic retail software forces your shop into workarounds. Global Optical POS is designed around frames, lenses and prescriptions from the first screen.</p>
+          </div>
+          <div class="feature-grid">
+            <article class="feature reveal">
+              <div class="icon"><svg viewBox="0 0 24 24"><path d="M6 3h12l1 4H5l1-4Z"/><path d="M5 7v13a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V7"/><path d="M9.5 12h5M9.5 16h5"/></svg></div>
+              <h3>Sales the optical way</h3>
+              <p>Bill a frame, two lenses and a case on one receipt — or a whole family's glasses on a single order. Multi-item and family sales are the normal case, not an exception.</p>
+            </article>
+            <article class="feature reveal">
+              <div class="icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="3.5"/><path d="M12 3.5v3M12 17.5v3M3.5 12h3M17.5 12h3"/></svg></div>
+              <h3>A lens catalogue that scales</h3>
+              <p>Lenses are organised in a proper hierarchy — type, power, coating, brand — so thousands of lens variants stay findable at the counter instead of becoming a spreadsheet.</p>
+            </article>
+            <article class="feature reveal">
+              <div class="icon"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="8" r="3.6"/><path d="M3.5 20c.8-3.6 3.6-5.4 7-5.4s6.2 1.8 7 5.4"/><path d="M16 4.6a3.6 3.6 0 0 1 0 6.8M18.6 14.9c1 .8 1.7 2 2 3.6"/></svg></div>
+              <h3>One record per customer</h3>
+              <p>Every customer has a single source of truth: contact details, prescription history and every past order. No duplicate cards, no lost Rx when a regular comes back.</p>
+            </article>
+            <article class="feature reveal">
+              <div class="icon"><svg viewBox="0 0 24 24"><path d="M4 8.5 12 4l8 4.5v7L12 20l-8-4.5v-7Z"/><path d="M4 8.5 12 13l8-4.5M12 13v7"/></svg></div>
+              <h3>Inventory with true cost</h3>
+              <p>Stock and cost of goods are tracked per item, so margins on reports are real numbers — what a frame or lens actually cost you, not a guess at month end.</p>
+            </article>
+            <article class="feature reveal">
+              <div class="icon"><svg viewBox="0 0 24 24"><path d="M4 20V9.5L12 4l8 5.5V20"/><path d="M9.5 20v-5.5h5V20M2.5 20h19"/></svg></div>
+              <h3>Every branch, one view</h3>
+              <p>Create branches, assign staff roles per branch, and see sales and stock across the whole business. Each branch keeps its own settings while you keep the full picture.</p>
+            </article>
+            <article class="feature reveal">
+              <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 3.5 5 6v5.5c0 4.6 3 7.7 7 9 4-1.3 7-4.4 7-9V6l-7-2.5Z"/><path d="m9 11.8 2.2 2.2 4-4.2"/></svg></div>
+              <h3>Roles, PINs and audit trail</h3>
+              <p>Owners, admins, managers and staff each get the access they need — sensitive actions sit behind a manager PIN, and changes are audit-logged so nothing moves silently.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Dashboard split -->
+      <section class="split" id="workflow">
+        <div class="wrap split-grid">
+          <div class="reveal">
+            <h2 style="font-size: clamp(1.75rem, 3.4vw, 2.5rem); font-weight: 700;">Your whole shop, readable at a glance</h2>
+            <p style="margin-top: 14px; font-size: 1.08rem; color: var(--ink-2);">Open the app and the day is already summarised — what sold, what's running low, and which customers are due back.</p>
+            <ul class="check-list">
+              <li>
+                <span class="tick"><svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg></span>
+                <div><strong>Reports you can trust</strong><span>Sales, profit and stock reports built on accurate item costs — dependable numbers for decisions, not estimates.</span></div>
+              </li>
+              <li>
+                <span class="tick"><svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg></span>
+                <div><strong>Backup and sync built in</strong><span>Your data backs up and syncs, so a lost or replaced phone never means a lost business.</span></div>
+              </li>
+              <li>
+                <span class="tick"><svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg></span>
+                <div><strong>Support when you need it</strong><span>Raise a support ticket from inside the platform and follow it through — help is part of the subscription, not an afterthought.</span></div>
+              </li>
+            </ul>
+          </div>
+          <div class="phone-wrap reveal">
+            <div class="phone" role="img" aria-label="Global Optical POS reports screen in Bengali: weekly sales chart, frame and lens sales, dues collected">
+              <div class="phone-screen" lang="bn" dir="ltr" aria-hidden="true">
+                <div class="phone-status"><span>৯:৪১</span><span class="dots"><i></i><i></i><i></i><i></i></span></div>
+                <div class="app-head">
+                  <div><strong style="font-size:1.15rem">রিপোর্ট</strong><span>এই সপ্তাহ · ঢাকা শাখা</span></div>
+                  <span class="bell"><svg viewBox="0 0 24 24"><path d="M6 16v-5a6 6 0 0 1 12 0v5l1.5 3h-15L6 16Z"/><path d="M10 21a2.2 2.2 0 0 0 4 0"/></svg></span>
+                </div>
+                <div class="app-body">
+                  <div class="stat-grid">
+                    <div class="stat"><span>সাপ্তাহিক বিক্রি</span><strong>৳৮৪,৩০০</strong><em>৯৬টি অর্ডার</em></div>
+                    <div class="stat"><span>সাপ্তাহিক লাভ</span><strong>৳৩১,৭৫০</strong><em>আসল খরচ ধরে</em></div>
+                  </div>
+                  <div class="bars">
+                    <span class="bar"><i style="height:44px"></i>শনি</span>
+                    <span class="bar"><i style="height:58px"></i>রবি</span>
+                    <span class="bar"><i style="height:50px"></i>সোম</span>
+                    <span class="bar"><i style="height:66px"></i>মঙ্গল</span>
+                    <span class="bar"><i style="height:60px"></i>বুধ</span>
+                    <span class="bar hot"><i style="height:84px"></i>বৃহঃ</span>
+                    <span class="bar"><i style="height:38px"></i>শুক্র</span>
+                  </div>
+                  <div class="orders">
+                    <h4>এই সপ্তাহে</h4>
+                    <div class="order"><span class="av">ফ্র</span><div><strong>ফ্রেম বিক্রি</strong><span>সব ব্র্যান্ড</span></div><div class="amt"><strong>৪২টি</strong><span>স্টক আপডেট</span></div></div>
+                    <div class="order"><span class="av">লে</span><div><strong>লেন্স বিক্রি</strong><span>পাওয়ার অনুযায়ী</span></div><div class="amt"><strong>৬৮টি</strong><span>স্টক আপডেট</span></div></div>
+                    <div class="order"><span class="av">বা</span><div><strong>বাকি আদায়</strong><span>১১ জন কাস্টমার</span></div><div class="amt"><strong>৳৯,৪০০</strong><span>আদায় হয়েছে</span></div></div>
+                  </div>
+                  <div class="new-sale">+ নতুন বিক্রি</div>
+                </div>
+                <div class="app-nav">
+                  <span><svg viewBox="0 0 24 24"><path d="M4 11 12 4l8 7v9H4v-9Z"/></svg>হোম</span>
+                  <span><svg viewBox="0 0 24 24"><path d="M6 3h12l1 4H5l1-4Z"/><path d="M5 7v13h14V7"/></svg>বিক্রি</span>
+                  <span><svg viewBox="0 0 24 24"><circle cx="10.5" cy="8" r="3.6"/><path d="M3.5 20c.8-3.6 3.6-5.4 7-5.4s6.2 1.8 7 5.4"/></svg>কাস্টমার</span>
+                  <span class="on"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg>রিপোর্ট</span>
+                  <span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.8v3M12 18.2v3M2.8 12h3M18.2 12h3M5.5 5.5l2.1 2.1M16.4 16.4l2.1 2.1M18.5 5.5l-2.1 2.1M7.6 16.4l-2.1 2.1"/></svg>সেটিংস</span>
+                </div>
+              </div>
+            </div>
+            <p class="phone-caption">The real app reports screen — sales, profit and dues at a glance</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Steps -->
+      <section>
+        <div class="wrap">
+          <div class="section-head center reveal">
+            <h2>Running in three steps</h2>
+            <p>No servers to set up and no IT project. If you can sign in to Google, you can open your shop on Global Optical POS today.</p>
+          </div>
+          <div class="steps">
+            <article class="step reveal">
+              <div class="num">1</div>
+              <h3>Sign in &amp; create your shop</h3>
+              <p>Sign in with your Google account and complete the short owner onboarding — shop name, country and your first branch.</p>
+            </article>
+            <article class="step reveal">
+              <div class="num">2</div>
+              <h3>Add products &amp; staff</h3>
+              <p>Load your frames and lens catalogue, set prices in your own currency, and invite staff with the roles they should have.</p>
+            </article>
+            <article class="step reveal">
+              <div class="num">3</div>
+              <h3>Sell, track, grow</h3>
+              <p>Start billing at the counter. Sales, stock and customer history update themselves — across every branch you add later.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Global band -->
+      <section class="band" id="global">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <h2>Made for your country, not just one</h2>
+            <p>72 countries, each with its own currency and tax rules — and the app speaks বাংলা, English and العربية. Global Optical POS localises per shop and per branch, wherever you trade.</p>
+          </div>
+          <div class="locale-grid">
+            <article class="locale reveal">
+              <div class="icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M9 8.2c.7-1 1.8-1.5 3-1.5 1.9 0 3.2 1.1 3.2 2.6 0 3.4-6.4 2.2-6.4 5.4 0 1.5 1.4 2.6 3.2 2.6 1.3 0 2.4-.6 3.1-1.6M12 5v14"/></svg></div>
+              <h3>Your currency</h3>
+              <p>72 countries supported. Prices, receipts and reports in the currency your shop actually trades in — taka, riyal, dirham and more.</p>
+            </article>
+            <article class="locale reveal">
+              <div class="icon"><svg viewBox="0 0 24 24"><path d="M5 4h14v16H5z"/><path d="M8.5 9h7M8.5 12.5h7M8.5 16h4"/></svg></div>
+              <h3>Your tax rules</h3>
+              <p>Tax follows your country — Saudi Arabia 15%, UAE and Oman 5%, Bahrain 10%, Egypt 14%, Kuwait and Qatar 0% — set per branch.</p>
+            </article>
+            <article class="locale reveal">
+              <div class="icon"><svg viewBox="0 0 24 24"><path d="M6.5 3.5h4l1.5 4.5-2.3 1.7a12.5 12.5 0 0 0 4.6 4.6L16 12l4.5 1.5v4a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.5 5.7a2 2 0 0 1 2-2.2Z"/></svg></div>
+              <h3>Your phone formats</h3>
+              <p>Customer numbers validate and display in your local format, so records stay clean.</p>
+            </article>
+            <article class="locale reveal">
+              <div class="icon"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10.5h18M7 15.5h4"/></svg></div>
+              <h3>Your payment methods</h3>
+              <p>Cash, card and the local payment options your customers actually use at the counter.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pricing -->
+      <section id="pricing">
+        <div class="wrap">
+          <div class="section-head center reveal">
+            <h2>Start free. Decide with real numbers.</h2>
+            <p>Every shop starts with a full 14-day trial — the complete platform, not a cut-down demo.</p>
+          </div>
+          <div class="plans">
+            <article class="plan reveal">
+              <span class="tag">Free trial</span>
+              <h3>14 days, everything on</h3>
+              <p class="price">৳0 <small>for 14 days</small></p>
+              <p class="desc">Run your real shop on it: your products, your staff, your customers.</p>
+              <ul>
+                <li><svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Full sales, lens catalogue and customer records</li>
+                <li><svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Multi-branch and staff roles included</li>
+                <li><svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Reports, backup and sync</li>
+                <li><svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg>No card required — sign in with Google</li>
+              </ul>
+              <a class="btn btn-primary" href="https://optical-pos.lovable.app">Start free trial</a>
+            </article>
+            <article class="plan reveal">
+              <span class="tag">Standard</span>
+              <h3>Monthly plan</h3>
+              <p class="price">৳1,000 <small>/ 30 days</small></p>
+              <p class="desc">After the trial, keep the whole platform running month to month.</p>
+              <ul>
+                <li><svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Everything from the trial, uninterrupted</li>
+                <li><svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Your data, branches and history carry over</li>
+                <li><svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Pay by bKash, renew in-platform</li>
+                <li><svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Support tickets with a real audit trail</li>
+              </ul>
+              <a class="btn btn-primary" href="https://optical-pos.lovable.app">Start with the free trial</a>
+            </article>
+            <article class="plan featured reveal">
+              <span class="tag">Best value</span>
+              <h3>Yearly plan</h3>
+              <p class="price">৳10,000 <small>/ 365 days</small></p>
+              <p class="desc">One payment for the full year — two months free compared with monthly.</p>
+              <ul>
+                <li><svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Everything in Standard, all year</li>
+                <li><svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg>No monthly renewal to remember</li>
+                <li><svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Pay by bKash, renew in-platform</li>
+                <li><svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Support tickets with a real audit trail</li>
+              </ul>
+              <a class="btn btn-primary" href="https://optical-pos.lovable.app">Start with the free trial</a>
+            </article>
+          </div>
+          <p class="plans-note">Questions about pricing? Message us on WhatsApp at <a href="https://wa.me/8801811018112" target="_blank" rel="noopener" style="font-weight:700;">+880 1811-018112</a> or see the FAQ below.</p>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section id="faq" style="padding-top: 20px;">
+        <div class="wrap">
+          <div class="section-head center reveal">
+            <h2>Questions, answered</h2>
+          </div>
+          <div class="faq">
+            <details class="reveal">
+              <summary>Is Global Optical POS only for optical shops?</summary>
+              <p>Yes — deliberately. Frames, lenses, prescriptions, family orders and lens-power stock are built into the core instead of bolted on, which is exactly what generic retail POS software gets wrong for eyewear businesses.</p>
+            </details>
+            <details class="reveal">
+              <summary>What do I need to start the free trial?</summary>
+              <p>Just a Google account and any phone or computer — the app runs in the browser as a PWA and on Android. Sign in, complete the owner onboarding, create your first branch, and your 14-day trial runs with every feature enabled. No card is asked for.</p>
+            </details>
+            <details class="reveal">
+              <summary>I have more than one shop. Can it handle branches?</summary>
+              <p>Yes. Create a branch for each location, assign staff roles per branch, and keep branch-level settings like currency and tax — while you see sales, stock and reports across the whole business in one place.</p>
+            </details>
+            <details class="reveal">
+              <summary>Does it work in my country?</summary>
+              <p>Very likely — 72 countries are supported, each with its own currency, tax rate, phone format and payment methods, configured per branch rather than hardcoded to one market. If your country isn't covered yet, tell us — the list grows with demand.</p>
+            </details>
+            <details class="reveal">
+              <summary>What happens to my data if my phone is lost?</summary>
+              <p>Your shop data is backed up and synced, and sensitive exports are protected. Sign in on a new device and your customers, products and history are there — a lost phone is an inconvenience, not a lost business.</p>
+            </details>
+            <details class="reveal">
+              <summary>Who can see and change what in my shop?</summary>
+              <p>You control it. Owners, admins, managers and staff have separate permissions, sensitive actions require a manager PIN, and changes are audit-logged so you can always see who did what.</p>
+            </details>
+            <details class="reveal">
+              <summary>Which languages does the app support?</summary>
+              <p>বাংলা, English and العربية — the full app, including help and receipts, with a proper right-to-left layout for Arabic. Each staff member can use the language they are comfortable in.</p>
+            </details>
+            <details class="reveal">
+              <summary>How can I contact you quickly?</summary>
+              <p>Message us on WhatsApp at <a href="https://wa.me/8801811018112" target="_blank" rel="noopener" style="font-weight:700;">+880 1811-018112</a> — ask about the free trial, pricing for your country, or setting up your shop, and we'll reply there. You can also follow product news and updates on our <a href="https://facebook.com/GlobalOpticalPOS" target="_blank" rel="noopener" style="font-weight:700;">Facebook page</a>.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA / Contact -->
+      <section id="contact" style="padding-top: 8px;">
+        <div class="wrap">
+          <div class="cta-band reveal">
+            <h2>Your next 14 days of trading could run on this.</h2>
+            <p>Set up your shop, load your frames and lenses, and bill your first family order today — free, with everything switched on. Prefer to talk first? Message us on WhatsApp at +880 1811-018112.</p>
+            <div class="cta-actions">
+              <a class="btn btn-primary" href="https://optical-pos.lovable.app">Start your 14-day free trial</a>
+            </div>
+            <div class="cta-secondary">
+              <a href="https://wa.me/8801811018112?text=Hello%2C%20I%27m%20interested%20in%20Global%20Optical%20POS.%20Please%20share%20details%20about%20the%20free%20trial." target="_blank" rel="noopener">Questions? Chat on WhatsApp — +880 1811-018112</a>
+              <a href="https://facebook.com/GlobalOpticalPOS" target="_blank" rel="noopener">Follow us on Facebook</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <div class="footer-grid">
+          <a class="brand" href="#top">
+            <span class="mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="14" r="3.4"/><circle cx="17" cy="14" r="3.4"/><path d="M10.4 14c.5-.7 2.7-.7 3.2 0M3.6 13 2 9.5M20.4 13 22 9.5"/></svg>
+            </span>
+            Global Optical POS
+          </a>
+          <div class="footer-links">
+            <a href="#features">Features</a>
+            <a href="#workflow">How it works</a>
+            <a href="#global">Global-ready</a>
+            <a href="#pricing">Pricing</a>
+            <a href="#faq">FAQ</a>
+            <a href="#contact">Contact</a>
+          </div>
+        </div>
+        <div class="footer-contact">
+          <a href="https://wa.me/8801811018112?text=Hello%2C%20I%27m%20interested%20in%20Global%20Optical%20POS." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>WhatsApp: +880 1811-018112</a>
+          <a class="fb-link" href="https://facebook.com/GlobalOpticalPOS" target="_blank" rel="noopener"><svg class="fb" viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>Facebook: @GlobalOpticalPOS</a>
+          <span>Tap to start a WhatsApp chat — no need to save the number first.</span>
+        </div>
+        <p class="footer-note">globalopticalpos.com — the point-of-sale platform for optical shops, worldwide. © 2026 Global Optical POS.</p>
+      </div>
+    </footer>
+
+
+    <script>
+      (function () {
+        var btn = document.getElementById('menuBtn');
+        var links = document.getElementById('navLinks');
+        btn.addEventListener('click', function () {
+          var open = links.classList.toggle('open');
+          btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+          btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+        });
+        links.addEventListener('click', function (e) {
+          if (e.target.tagName === 'A') {
+            links.classList.remove('open');
+            btn.setAttribute('aria-expanded', 'false');
+          }
+        });
+
+      })();
+    </script>
+    <script>
+(function () {
+  var BN = {
+    "Features": "ফিচার",
+    "How it works": "কীভাবে কাজ করে",
+    "Global-ready": "৭২ দেশে চলে",
+    "Pricing": "দাম",
+    "FAQ": "জিজ্ঞাসা",
+    "Contact": "যোগাযোগ",
+    "Start free trial": "ফ্রি ট্রায়াল শুরু করুন",
+    "The POS built": "শুধু অপটিক্যাল দোকানের জন্যই",
+    "only for optical shops": "তৈরি POS",
+    "— not adapted for them.": "— পরে মানিয়ে নেওয়া নয়।",
+    "Global Optical POS handles the way eyewear actually sells: frames and lenses on one bill, family orders, prescription history, and stock that tracks every lens power — across one shop or many branches, in any country.": "চশমা যেভাবে বিক্রি হয়, Global Optical POS ঠিক সেভাবেই কাজ করে: ফ্রেম আর লেন্স এক বিলে, পরিবারের অর্ডার একসঙ্গে, প্রেসক্রিপশনের ইতিহাস, আর প্রতিটি লেন্স পাওয়ারের স্টক হিসাব — এক দোকান হোক বা অনেক শাখা, যেকোনো দেশে।",
+    "Start your 14-day free trial": "১৪ দিনের ফ্রি ট্রায়াল শুরু করুন",
+    "Questions? Chat on WhatsApp": "প্রশ্ন আছে? WhatsApp-এ মেসেজ করুন",
+    "Questions? Chat on WhatsApp — +880 1811-018112": "প্রশ্ন আছে? WhatsApp-এ মেসেজ করুন — +880 1811-018112",
+    "No card needed to start": "শুরু করতে কার্ড লাগবে না",
+    "Sign in with Google": "Google দিয়ে সাইন-ইন",
+    "Web / PWA + Android": "ওয়েব / PWA + Android",
+    "14-day free trial": "১৪ দিন ফ্রি ট্রায়াল",
+    "then ৳1,000 / 30 days or ৳10,000 / 365 days": "তারপর ৳১,০০০ / ৩০ দিন অথবা ৳১০,০০০ / ৩৬৫ দিন",
+    "The real app home screen — in Bengali, the way your staff will use it": "আসল অ্যাপের হোম স্ক্রিন — বাংলায়, আপনার স্টাফ যেভাবে ব্যবহার করবেন",
+    "The real app reports screen — sales, profit and dues at a glance": "আসল অ্যাপের রিপোর্ট স্ক্রিন — বিক্রি, লাভ আর বাকি এক নজরে",
+    "Everything an optical shop runs on, in one place": "অপটিক্যাল দোকানের সব কাজ, এক জায়গায়",
+    "Generic retail software forces your shop into workarounds. Global Optical POS is designed around frames, lenses and prescriptions from the first screen.": "সাধারণ রিটেইল সফটওয়্যারে দোকান চালাতে গেলে ঘুরপথ নিতে হয়। Global Optical POS প্রথম স্ক্রিন থেকেই ফ্রেম, লেন্স আর প্রেসক্রিপশন ঘিরে তৈরি।",
+    "Sales the optical way": "অপটিক্যাল ধাঁচে বিক্রি",
+    "Bill a frame, two lenses and a case on one receipt — or a whole family's glasses on a single order. Multi-item and family sales are the normal case, not an exception.": "এক রসিদে ফ্রেম, দুই লেন্স আর কেস — কিংবা পুরো পরিবারের চশমা এক অর্ডারে। একাধিক আইটেম আর ফ্যামিলি সেল এখানে স্বাভাবিক, ব্যতিক্রম নয়।",
+    "A lens catalogue that scales": "বড় হলেও গোছানো লেন্স ক্যাটালগ",
+    "Lenses are organised in a proper hierarchy — type, power, coating, brand — so thousands of lens variants stay findable at the counter instead of becoming a spreadsheet.": "লেন্স সাজানো থাকে ঠিকঠাক ধাপে — টাইপ, পাওয়ার, কোটিং, ব্র্যান্ড — তাই হাজারো লেন্সের ধরন কাউন্টারেই খুঁজে পাওয়া যায়, স্প্রেডশিট হয়ে যায় না।",
+    "One record per customer": "প্রতি কাস্টমারের একটাই রেকর্ড",
+    "Every customer has a single source of truth: contact details, prescription history and every past order. No duplicate cards, no lost Rx when a regular comes back.": "প্রতি কাস্টমারের তথ্যের একটাই ঠিকানা: যোগাযোগ, প্রেসক্রিপশনের ইতিহাস আর আগের সব অর্ডার। ডুপ্লিকেট কার্ড নেই, নিয়মিত কাস্টমার ফিরলে প্রেসক্রিপশন হারায় না।",
+    "Inventory with true cost": "আসল খরচসহ স্টক হিসাব",
+    "Stock and cost of goods are tracked per item, so margins on reports are real numbers — what a frame or lens actually cost you, not a guess at month end.": "প্রতি আইটেমের স্টক আর কেনা খরচ হিসাব থাকে, তাই রিপোর্টের লাভ আসল সংখ্যা — ফ্রেম বা লেন্সে সত্যি কত খরচ হয়েছে, মাস শেষে আন্দাজ নয়।",
+    "Every branch, one view": "সব শাখা, এক নজরে",
+    "Create branches, assign staff roles per branch, and see sales and stock across the whole business. Each branch keeps its own settings while you keep the full picture.": "শাখা তৈরি করুন, শাখা অনুযায়ী স্টাফের রোল দিন, আর পুরো ব্যবসার বিক্রি ও স্টক দেখুন এক জায়গা থেকে। প্রতি শাখার নিজের সেটিং থাকে, আপনার কাছে থাকে পুরো ছবি।",
+    "Roles, PINs and audit trail": "রোল, PIN আর অডিট হিসাব",
+    "Owners, admins, managers and staff each get the access they need — sensitive actions sit behind a manager PIN, and changes are audit-logged so nothing moves silently.": "মালিক, অ্যাডমিন, ম্যানেজার আর স্টাফ — যার যতটুকু দরকার ততটুকুই অ্যাক্সেস। সংবেদনশীল কাজে ম্যানেজার PIN লাগে, আর সব পরিবর্তন অডিট লগে থাকে — চুপচাপ কিছু বদলায় না।",
+    "Your whole shop, readable at a glance": "পুরো দোকান, এক নজরেই বোঝা যায়",
+    "Open the app and the day is already summarised — what sold, what's running low, and which customers are due back.": "অ্যাপ খুললেই দিনের হিসাব তৈরি — কী বিক্রি হলো, কী কমে আসছে, কোন কাস্টমারের ফেরার সময় হলো।",
+    "Reports you can trust": "ভরসা করার মতো রিপোর্ট",
+    "Sales, profit and stock reports built on accurate item costs — dependable numbers for decisions, not estimates.": "সঠিক আইটেম খরচের ওপর তৈরি বিক্রি, লাভ আর স্টক রিপোর্ট — সিদ্ধান্ত নেওয়ার মতো নির্ভরযোগ্য সংখ্যা, আন্দাজ নয়।",
+    "Backup and sync built in": "ব্যাকআপ আর সিঙ্ক ভেতরেই আছে",
+    "Your data backs up and syncs, so a lost or replaced phone never means a lost business.": "আপনার ডেটা ব্যাকআপ ও সিঙ্ক হয়, তাই ফোন হারালে বা বদলালে ব্যবসার হিসাব হারায় না।",
+    "Support when you need it": "দরকারে সাপোর্ট",
+    "Raise a support ticket from inside the platform and follow it through — help is part of the subscription, not an afterthought.": "প্ল্যাটফর্মের ভেতর থেকেই সাপোর্ট টিকিট খুলুন আর অগ্রগতি দেখুন — সাহায্য সাবস্ক্রিপশনেরই অংশ, পরে ভাবা বিষয় নয়।",
+    "Running in three steps": "তিন ধাপেই চালু",
+    "No servers to set up and no IT project. If you can sign in to Google, you can open your shop on Global Optical POS today.": "সার্ভার বসানো নেই, IT প্রজেক্টও নেই। Google-এ সাইন-ইন করতে পারলেই আজই Global Optical POS-এ দোকান খুলতে পারবেন।",
+    "Sign in & create your shop": "সাইন-ইন করে দোকান তৈরি করুন",
+    "Sign in with your Google account and complete the short owner onboarding — shop name, country and your first branch.": "Google অ্যাকাউন্ট দিয়ে সাইন-ইন করে ছোট্ট মালিক-সেটআপ শেষ করুন — দোকানের নাম, দেশ আর প্রথম শাখা।",
+    "Add products & staff": "পণ্য আর স্টাফ যোগ করুন",
+    "Load your frames and lens catalogue, set prices in your own currency, and invite staff with the roles they should have.": "ফ্রেম আর লেন্সের ক্যাটালগ তুলুন, নিজের মুদ্রায় দাম বসান, আর স্টাফকে তাদের রোল দিয়ে যোগ করুন।",
+    "Sell, track, grow": "বিক্রি করুন, হিসাব রাখুন, এগিয়ে যান",
+    "Start billing at the counter. Sales, stock and customer history update themselves — across every branch you add later.": "কাউন্টারে বিল করা শুরু করুন। বিক্রি, স্টক আর কাস্টমারের ইতিহাস নিজে নিজেই আপডেট হয় — পরে যোগ করা সব শাখাতেই।",
+    "Made for your country, not just one": "এক দেশের জন্য নয়, আপনার দেশের জন্য",
+    "72 countries, each with its own currency and tax rules — and the app speaks বাংলা, English and العربية. Global Optical POS localises per shop and per branch, wherever you trade.": "৭২টি দেশ, প্রতিটির নিজের মুদ্রা আর করের নিয়ম — আর অ্যাপ চলে বাংলা, English ও العربية ভাষায়। যেখানেই ব্যবসা করুন, Global Optical POS দোকান ও শাখা অনুযায়ী মানিয়ে নেয়।",
+    "Your currency": "আপনার মুদ্রা",
+    "72 countries supported. Prices, receipts and reports in the currency your shop actually trades in — taka, riyal, dirham and more.": "৭২টি দেশ সাপোর্টেড। দাম, রসিদ আর রিপোর্ট আপনার দোকানের আসল মুদ্রায় — টাকা, রিয়াল, দিরহামসহ আরও অনেক।",
+    "Your tax rules": "আপনার করের নিয়ম",
+    "Tax follows your country — Saudi Arabia 15%, UAE and Oman 5%, Bahrain 10%, Egypt 14%, Kuwait and Qatar 0% — set per branch.": "কর আপনার দেশ অনুযায়ী — সৌদি আরব ১৫%, UAE ও ওমান ৫%, বাহরাইন ১০%, মিশর ১৪%, কুয়েত ও কাতার ০% — শাখা অনুযায়ী সেট করা যায়।",
+    "Your phone formats": "আপনার ফোন নম্বরের ফরম্যাট",
+    "Customer numbers validate and display in your local format, so records stay clean.": "কাস্টমারের নম্বর স্থানীয় ফরম্যাটে যাচাই ও দেখানো হয়, তাই রেকর্ড থাকে পরিষ্কার।",
+    "Your payment methods": "আপনার পেমেন্ট পদ্ধতি",
+    "Cash, card and the local payment options your customers actually use at the counter.": "ক্যাশ, কার্ড আর কাউন্টারে কাস্টমাররা সত্যি যেসব স্থানীয় পেমেন্ট ব্যবহার করেন।",
+    "Start free. Decide with real numbers.": "ফ্রি শুরু করুন। আসল হিসাব দেখে সিদ্ধান্ত নিন।",
+    "Every shop starts with a full 14-day trial — the complete platform, not a cut-down demo.": "প্রতিটি দোকান শুরু করে পুরো ১৪ দিনের ট্রায়ালে — সম্পূর্ণ প্ল্যাটফর্ম, কাটছাঁট ডেমো নয়।",
+    "Free trial": "ফ্রি ট্রায়াল",
+    "14 days, everything on": "১৪ দিন, সব চালু",
+    "৳0": "৳০",
+    "for 14 days": "১৪ দিনের জন্য",
+    "Run your real shop on it: your products, your staff, your customers.": "আসল দোকানই চালান এতে: আপনার পণ্য, আপনার স্টাফ, আপনার কাস্টমার।",
+    "Full sales, lens catalogue and customer records": "পুরো বিক্রি, লেন্স ক্যাটালগ আর কাস্টমার রেকর্ড",
+    "Multi-branch and staff roles included": "একাধিক শাখা আর স্টাফ রোলসহ",
+    "Reports, backup and sync": "রিপোর্ট, ব্যাকআপ আর সিঙ্ক",
+    "No card required — sign in with Google": "কার্ড লাগবে না — Google দিয়ে সাইন-ইন",
+    "Standard": "স্ট্যান্ডার্ড",
+    "Monthly plan": "মাসিক প্ল্যান",
+    "৳1,000": "৳১,০০০",
+    "/ 30 days": "/ ৩০ দিন",
+    "After the trial, keep the whole platform running month to month.": "ট্রায়ালের পর পুরো প্ল্যাটফর্ম মাসে মাসে চালিয়ে যান।",
+    "Everything from the trial, uninterrupted": "ট্রায়ালের সবকিছু, বিরতি ছাড়া",
+    "Your data, branches and history carry over": "আপনার ডেটা, শাখা আর ইতিহাস থেকে যাবে",
+    "Pay by bKash, renew in-platform": "বিকাশে পেমেন্ট, অ্যাপের ভেতরেই রিনিউ",
+    "Support tickets with a real audit trail": "অডিট হিসাবসহ সাপোর্ট টিকিট",
+    "Best value": "সবচেয়ে লাভজনক",
+    "Yearly plan": "বার্ষিক প্ল্যান",
+    "৳10,000": "৳১০,০০০",
+    "/ 365 days": "/ ৩৬৫ দিন",
+    "One payment for the full year — two months free compared with monthly.": "পুরো বছরের জন্য একবার পেমেন্ট — মাসিকের তুলনায় দুই মাস ফ্রি।",
+    "Everything in Standard, all year": "স্ট্যান্ডার্ডের সবকিছু, সারা বছর",
+    "No monthly renewal to remember": "প্রতি মাসে রিনিউ মনে রাখতে হবে না",
+    "Start with the free trial": "ফ্রি ট্রায়াল দিয়ে শুরু করুন",
+    "Questions about pricing? Message us on WhatsApp at": "দাম নিয়ে প্রশ্ন আছে? WhatsApp-এ মেসেজ করুন",
+    "or see the FAQ below.": "অথবা নিচের জিজ্ঞাসা অংশ দেখুন।",
+    "Questions, answered": "সাধারণ জিজ্ঞাসা",
+    "Is Global Optical POS only for optical shops?": "Global Optical POS কি শুধু অপটিক্যাল দোকানের জন্য?",
+    "Yes — deliberately. Frames, lenses, prescriptions, family orders and lens-power stock are built into the core instead of bolted on, which is exactly what generic retail POS software gets wrong for eyewear businesses.": "হ্যাঁ — ইচ্ছা করেই। ফ্রেম, লেন্স, প্রেসক্রিপশন, পরিবারের অর্ডার আর লেন্স পাওয়ারের স্টক মূল কাঠামোতেই আছে, পরে জোড়া দেওয়া নয় — সাধারণ রিটেইল POS চশমার ব্যবসায় ঠিক এখানেই ভুল করে।",
+    "What do I need to start the free trial?": "ফ্রি ট্রায়াল শুরু করতে কী লাগবে?",
+    "Just a Google account and any phone or computer — the app runs in the browser as a PWA and on Android. Sign in, complete the owner onboarding, create your first branch, and your 14-day trial runs with every feature enabled. No card is asked for.": "শুধু একটা Google অ্যাকাউন্ট আর যেকোনো ফোন বা কম্পিউটার — অ্যাপ ব্রাউজারে PWA হিসেবে আর Android-এ চলে। সাইন-ইন করে মালিক-সেটআপ শেষ করুন, প্রথম শাখা তৈরি করুন, আর সব ফিচারসহ ১৪ দিনের ট্রায়াল চলবে। কার্ড চাওয়া হবে না।",
+    "I have more than one shop. Can it handle branches?": "আমার একাধিক দোকান আছে। শাখা সামলাতে পারবে?",
+    "Yes. Create a branch for each location, assign staff roles per branch, and keep branch-level settings like currency and tax — while you see sales, stock and reports across the whole business in one place.": "হ্যাঁ। প্রতি জায়গার জন্য শাখা তৈরি করুন, শাখা অনুযায়ী স্টাফের রোল দিন, মুদ্রা ও করের মতো শাখা-সেটিং আলাদা রাখুন — আর পুরো ব্যবসার বিক্রি, স্টক ও রিপোর্ট দেখুন এক জায়গা থেকে।",
+    "Does it work in my country?": "আমার দেশে চলবে তো?",
+    "Very likely — 72 countries are supported, each with its own currency, tax rate, phone format and payment methods, configured per branch rather than hardcoded to one market. If your country isn't covered yet, tell us — the list grows with demand.": "খুব সম্ভবত — ৭২টি দেশ সাপোর্টেড, প্রতিটির নিজের মুদ্রা, করের হার, ফোন ফরম্যাট আর পেমেন্ট পদ্ধতি, শাখা অনুযায়ী সেট করা যায়। আপনার দেশ এখনো না থাকলে জানান — চাহিদা অনুযায়ী তালিকা বাড়ে।",
+    "What happens to my data if my phone is lost?": "ফোন হারালে আমার ডেটার কী হবে?",
+    "Your shop data is backed up and synced, and sensitive exports are protected. Sign in on a new device and your customers, products and history are there — a lost phone is an inconvenience, not a lost business.": "দোকানের ডেটা ব্যাকআপ ও সিঙ্ক থাকে, সংবেদনশীল এক্সপোর্ট সুরক্ষিত। নতুন ডিভাইসে সাইন-ইন করলেই কাস্টমার, পণ্য আর ইতিহাস ফিরে পাবেন — ফোন হারানো ঝামেলা, ব্যবসা হারানো নয়।",
+    "Who can see and change what in my shop?": "আমার দোকানে কে কী দেখতে ও বদলাতে পারবে?",
+    "You control it. Owners, admins, managers and staff have separate permissions, sensitive actions require a manager PIN, and changes are audit-logged so you can always see who did what.": "নিয়ন্ত্রণ আপনার হাতে। মালিক, অ্যাডমিন, ম্যানেজার আর স্টাফের আলাদা অনুমতি, সংবেদনশীল কাজে ম্যানেজার PIN লাগে, আর সব পরিবর্তন অডিট লগে থাকে — কে কী করেছে সবসময় দেখতে পারবেন।",
+    "Which languages does the app support?": "অ্যাপ কোন কোন ভাষায় চলে?",
+    "বাংলা, English and العربية — the full app, including help and receipts, with a proper right-to-left layout for Arabic. Each staff member can use the language they are comfortable in.": "বাংলা, English ও العربية — পুরো অ্যাপ, সাহায্য আর রসিদসহ, আরবির জন্য ঠিকঠাক ডান-থেকে-বাম লেআউট। প্রতি স্টাফ নিজের সুবিধার ভাষা ব্যবহার করতে পারবেন।",
+    "How can I contact you quickly?": "দ্রুত যোগাযোগ করব কীভাবে?",
+    "Message us on WhatsApp at": "WhatsApp-এ মেসেজ করুন",
+    "— ask about the free trial, pricing for your country, or setting up your shop, and we'll reply there. You can also follow product news and updates on our": "— ফ্রি ট্রায়াল, আপনার দেশের দাম বা দোকান সেটআপ নিয়ে জিজ্ঞেস করুন, সেখানেই উত্তর দেব। পণ্যের খবর আর আপডেট পেতে আমাদের",
+    "Facebook page": "Facebook পেজ",
+    "Your next 14 days of trading could run on this.": "আগামী ১৪ দিনের ব্যবসা চলতে পারে এতেই।",
+    "Set up your shop, load your frames and lenses, and bill your first family order today — free, with everything switched on. Prefer to talk first? Message us on WhatsApp at +880 1811-018112.": "দোকান সেটআপ করুন, ফ্রেম আর লেন্স তুলুন, আজই প্রথম পরিবারের অর্ডার বিল করুন — ফ্রি, সবকিছু চালু অবস্থায়। আগে কথা বলতে চান? WhatsApp-এ মেসেজ করুন +880 1811-018112 নম্বরে।",
+    "Follow us on Facebook": "Facebook-এ ফলো করুন",
+    "WhatsApp: +880 1811-018112": "WhatsApp: +880 1811-018112",
+    "Tap to start a WhatsApp chat — no need to save the number first.": "ট্যাপ করলেই WhatsApp চ্যাট শুরু — আগে নম্বর সেভ করতে হবে না।",
+    "globalopticalpos.com — the point-of-sale platform for optical shops, worldwide. © 2026 Global Optical POS.": "globalopticalpos.com — সারা বিশ্বের অপটিক্যাল দোকানের পয়েন্ট-অব-সেল প্ল্যাটফর্ম। © ২০২৬ Global Optical POS।"
+  };
+  var AR = {
+    "Features": "المزايا",
+    "How it works": "كيف يعمل",
+    "Global-ready": "٧٢ دولة",
+    "Pricing": "الأسعار",
+    "FAQ": "الأسئلة الشائعة",
+    "Contact": "اتصل بنا",
+    "Start free trial": "ابدأ التجربة المجانية",
+    "The POS built": "نظام نقاط بيع صُنع",
+    "only for optical shops": "لمحلات النظارات فقط",
+    "— not adapted for them.": "— وليس مُكيَّفًا لها لاحقًا.",
+    "Global Optical POS handles the way eyewear actually sells: frames and lenses on one bill, family orders, prescription history, and stock that tracks every lens power — across one shop or many branches, in any country.": "يتعامل Global Optical POS مع بيع النظارات كما يحدث فعلًا: إطار وعدسات في فاتورة واحدة، طلبات العائلة، سجل الوصفات، ومخزون يتتبع كل درجة عدسة — في محل واحد أو فروع كثيرة، في أي دولة.",
+    "Start your 14-day free trial": "ابدأ تجربتك المجانية لمدة ١٤ يومًا",
+    "Questions? Chat on WhatsApp": "عندك سؤال؟ راسلنا على واتساب",
+    "Questions? Chat on WhatsApp — +880 1811-018112": "عندك سؤال؟ راسلنا على واتساب — ‎+880 1811-018112‎",
+    "No card needed to start": "لا حاجة لبطاقة للبدء",
+    "Sign in with Google": "تسجيل الدخول بجوجل",
+    "Web / PWA + Android": "ويب / PWA + أندرويد",
+    "14-day free trial": "تجربة مجانية ١٤ يومًا",
+    "then ৳1,000 / 30 days or ৳10,000 / 365 days": "ثم ‎৳1,000‎ / 30 يومًا أو ‎৳10,000‎ / 365 يومًا",
+    "The real app home screen — in Bengali, the way your staff will use it": "شاشة التطبيق الرئيسية الحقيقية — بالبنغالية، كما سيستخدمها موظفوك",
+    "The real app reports screen — sales, profit and dues at a glance": "شاشة تقارير التطبيق الحقيقية — المبيعات والربح والمستحقات في لمحة",
+    "Everything an optical shop runs on, in one place": "كل ما يحتاجه محل النظارات، في مكان واحد",
+    "Generic retail software forces your shop into workarounds. Global Optical POS is designed around frames, lenses and prescriptions from the first screen.": "برامج البيع العامة تفرض على محلك حلولًا ملتوية. أما Global Optical POS فمصمم حول الإطارات والعدسات والوصفات من أول شاشة.",
+    "Sales the optical way": "بيع على طريقة محلات النظارات",
+    "Bill a frame, two lenses and a case on one receipt — or a whole family's glasses on a single order. Multi-item and family sales are the normal case, not an exception.": "فاتورة واحدة لإطار وعدستين وعلبة — أو نظارات العائلة كلها في طلب واحد. البيع متعدد الأصناف وبيع العائلة هو الطبيعي هنا، وليس استثناءً.",
+    "A lens catalogue that scales": "كتالوج عدسات يكبر معك",
+    "Lenses are organised in a proper hierarchy — type, power, coating, brand — so thousands of lens variants stay findable at the counter instead of becoming a spreadsheet.": "العدسات مرتبة في تسلسل صحيح — النوع، الدرجة، الطلاء، العلامة — فتبقى آلاف الأنواع سهلة الإيجاد عند الكاونتر بدل أن تتحول إلى جدول بيانات.",
+    "One record per customer": "سجل واحد لكل عميل",
+    "Every customer has a single source of truth: contact details, prescription history and every past order. No duplicate cards, no lost Rx when a regular comes back.": "لكل عميل مصدر واحد للحقيقة: بيانات التواصل وسجل الوصفات وكل الطلبات السابقة. لا بطاقات مكررة، ولا وصفة ضائعة عند عودة عميل دائم.",
+    "Inventory with true cost": "مخزون بالتكلفة الحقيقية",
+    "Stock and cost of goods are tracked per item, so margins on reports are real numbers — what a frame or lens actually cost you, not a guess at month end.": "يُتتبع المخزون وتكلفة كل صنف، فتكون هوامش التقارير أرقامًا حقيقية — ما كلفك الإطار أو العدسة فعلًا، لا تخمينًا آخر الشهر.",
+    "Every branch, one view": "كل الفروع في نظرة واحدة",
+    "Create branches, assign staff roles per branch, and see sales and stock across the whole business. Each branch keeps its own settings while you keep the full picture.": "أنشئ الفروع، ووزّع أدوار الموظفين لكل فرع، وشاهد المبيعات والمخزون في العمل كله. لكل فرع إعداداته، ولك الصورة الكاملة.",
+    "Roles, PINs and audit trail": "أدوار ورموز PIN وسجل تدقيق",
+    "Owners, admins, managers and staff each get the access they need — sensitive actions sit behind a manager PIN, and changes are audit-logged so nothing moves silently.": "المالك والمشرف والمدير والموظفون — لكلٍّ ما يحتاجه فقط. الإجراءات الحساسة خلف رمز PIN للمدير، وكل تغيير مسجل في سجل التدقيق فلا يتحرك شيء بصمت.",
+    "Your whole shop, readable at a glance": "محلك كله، يُقرأ في لمحة",
+    "Open the app and the day is already summarised — what sold, what's running low, and which customers are due back.": "افتح التطبيق فتجد اليوم ملخصًا — ما بيع، وما يقترب من النفاد، ومن حان وقت عودته من العملاء.",
+    "Reports you can trust": "تقارير تثق بها",
+    "Sales, profit and stock reports built on accurate item costs — dependable numbers for decisions, not estimates.": "تقارير مبيعات وربح ومخزون مبنية على تكاليف دقيقة — أرقام يعتمد عليها في القرار، لا تقديرات.",
+    "Backup and sync built in": "نسخ احتياطي ومزامنة مدمجان",
+    "Your data backs up and syncs, so a lost or replaced phone never means a lost business.": "بياناتك تُنسخ احتياطيًا وتُزامَن، ففقدان الهاتف أو استبداله لا يعني أبدًا فقدان عملك.",
+    "Support when you need it": "دعم عند الحاجة",
+    "Raise a support ticket from inside the platform and follow it through — help is part of the subscription, not an afterthought.": "افتح تذكرة دعم من داخل المنصة وتابعها — المساعدة جزء من الاشتراك، وليست فكرة لاحقة.",
+    "Running in three steps": "يعمل في ثلاث خطوات",
+    "No servers to set up and no IT project. If you can sign in to Google, you can open your shop on Global Optical POS today.": "لا خوادم تُركَّب ولا مشروع تقنية معلومات. إن كنت تستطيع تسجيل الدخول إلى جوجل، يمكنك فتح محلك على Global Optical POS اليوم.",
+    "Sign in & create your shop": "سجّل الدخول وأنشئ محلك",
+    "Sign in with your Google account and complete the short owner onboarding — shop name, country and your first branch.": "سجّل الدخول بحساب جوجل وأكمل إعداد المالك القصير — اسم المحل والدولة وأول فرع.",
+    "Add products & staff": "أضف المنتجات والموظفين",
+    "Load your frames and lens catalogue, set prices in your own currency, and invite staff with the roles they should have.": "حمّل كتالوج الإطارات والعدسات، وضع الأسعار بعملتك، وادعُ الموظفين بالأدوار المناسبة.",
+    "Sell, track, grow": "بِع، تتبّع، وكبِّر عملك",
+    "Start billing at the counter. Sales, stock and customer history update themselves — across every branch you add later.": "ابدأ الفوترة عند الكاونتر. المبيعات والمخزون وسجل العملاء تتحدث بنفسها — في كل فرع تضيفه لاحقًا.",
+    "Made for your country, not just one": "مصمم لدولتك، لا لدولة واحدة",
+    "72 countries, each with its own currency and tax rules — and the app speaks বাংলা, English and العربية. Global Optical POS localises per shop and per branch, wherever you trade.": "٧٢ دولة، لكلٍّ عملتها وقواعدها الضريبية — والتطبيق يتكلم বাংলা وEnglish والعربية. يتكيّف Global Optical POS مع كل محل وفرع، أينما كان عملك.",
+    "Your currency": "عملتك",
+    "72 countries supported. Prices, receipts and reports in the currency your shop actually trades in — taka, riyal, dirham and more.": "دعم ٧٢ دولة. الأسعار والفواتير والتقارير بالعملة التي يتعامل بها محلك فعلًا — التاكا والريال والدرهم وغيرها.",
+    "Your tax rules": "قواعدك الضريبية",
+    "Tax follows your country — Saudi Arabia 15%, UAE and Oman 5%, Bahrain 10%, Egypt 14%, Kuwait and Qatar 0% — set per branch.": "الضريبة تتبع دولتك — السعودية ١٥٪، الإمارات وعُمان ٥٪، البحرين ١٠٪، مصر ١٤٪، الكويت وقطر ٠٪ — وتُضبط لكل فرع.",
+    "Your phone formats": "صيغ أرقام هاتفك",
+    "Customer numbers validate and display in your local format, so records stay clean.": "أرقام العملاء تُتحقق وتُعرض بصيغتك المحلية، فتبقى السجلات نظيفة.",
+    "Your payment methods": "طرق الدفع عندك",
+    "Cash, card and the local payment options your customers actually use at the counter.": "النقد والبطاقة وخيارات الدفع المحلية التي يستخدمها عملاؤك فعلًا عند الكاونتر.",
+    "Start free. Decide with real numbers.": "ابدأ مجانًا. وقرّر بأرقام حقيقية.",
+    "Every shop starts with a full 14-day trial — the complete platform, not a cut-down demo.": "كل محل يبدأ بتجربة كاملة لمدة ١٤ يومًا — المنصة كاملة، لا نسخة تجريبية مختصرة.",
+    "Free trial": "تجربة مجانية",
+    "14 days, everything on": "١٤ يومًا، كل شيء مفعّل",
+    "৳0": "‎৳0‎",
+    "for 14 days": "لمدة ١٤ يومًا",
+    "Run your real shop on it: your products, your staff, your customers.": "شغّل محلك الحقيقي عليه: منتجاتك وموظفوك وعملاؤك.",
+    "Full sales, lens catalogue and customer records": "مبيعات كاملة وكتالوج عدسات وسجلات عملاء",
+    "Multi-branch and staff roles included": "فروع متعددة وأدوار موظفين مشمولة",
+    "Reports, backup and sync": "تقارير ونسخ احتياطي ومزامنة",
+    "No card required — sign in with Google": "لا حاجة لبطاقة — سجّل الدخول بجوجل",
+    "Standard": "القياسية",
+    "Monthly plan": "الخطة الشهرية",
+    "৳1,000": "‎৳1,000‎",
+    "/ 30 days": "/ 30 يومًا",
+    "After the trial, keep the whole platform running month to month.": "بعد التجربة، أبقِ المنصة كاملة تعمل شهرًا بعد شهر.",
+    "Everything from the trial, uninterrupted": "كل ما في التجربة، دون انقطاع",
+    "Your data, branches and history carry over": "بياناتك وفروعك وسجلك تنتقل معك",
+    "Pay by bKash, renew in-platform": "ادفع عبر bKash وجدّد داخل المنصة",
+    "Support tickets with a real audit trail": "تذاكر دعم بسجل تدقيق حقيقي",
+    "Best value": "الأفضل قيمة",
+    "Yearly plan": "الخطة السنوية",
+    "৳10,000": "‎৳10,000‎",
+    "/ 365 days": "/ 365 يومًا",
+    "One payment for the full year — two months free compared with monthly.": "دفعة واحدة للسنة كاملة — شهران مجانًا مقارنة بالشهري.",
+    "Everything in Standard, all year": "كل ما في القياسية، طوال السنة",
+    "No monthly renewal to remember": "لا تجديد شهري تتذكره",
+    "Start with the free trial": "ابدأ بالتجربة المجانية",
+    "Questions about pricing? Message us on WhatsApp at": "أسئلة عن الأسعار؟ راسلنا على واتساب",
+    "or see the FAQ below.": "أو راجع الأسئلة الشائعة بالأسفل.",
+    "Questions, answered": "أسئلة وإجابات",
+    "Is Global Optical POS only for optical shops?": "هل Global Optical POS لمحلات النظارات فقط؟",
+    "Yes — deliberately. Frames, lenses, prescriptions, family orders and lens-power stock are built into the core instead of bolted on, which is exactly what generic retail POS software gets wrong for eyewear businesses.": "نعم — عن قصد. الإطارات والعدسات والوصفات وطلبات العائلة ومخزون درجات العدسات في صلب النظام لا إضافات لاحقة، وهذا بالضبط ما تخطئ فيه برامج البيع العامة مع أعمال النظارات.",
+    "What do I need to start the free trial?": "ما الذي أحتاجه لبدء التجربة المجانية؟",
+    "Just a Google account and any phone or computer — the app runs in the browser as a PWA and on Android. Sign in, complete the owner onboarding, create your first branch, and your 14-day trial runs with every feature enabled. No card is asked for.": "حساب جوجل فقط وأي هاتف أو كمبيوتر — يعمل التطبيق في المتصفح كـ PWA وعلى أندرويد. سجّل الدخول وأكمل إعداد المالك وأنشئ أول فرع، فتعمل تجربتك ١٤ يومًا بكل المزايا. لا تُطلب بطاقة.",
+    "I have more than one shop. Can it handle branches?": "لدي أكثر من محل. هل يدير الفروع؟",
+    "Yes. Create a branch for each location, assign staff roles per branch, and keep branch-level settings like currency and tax — while you see sales, stock and reports across the whole business in one place.": "نعم. أنشئ فرعًا لكل موقع، ووزّع أدوار الموظفين لكل فرع، واحتفظ بإعدادات الفرع كالعملة والضريبة — بينما ترى المبيعات والمخزون والتقارير للعمل كله في مكان واحد.",
+    "Does it work in my country?": "هل يعمل في دولتي؟",
+    "Very likely — 72 countries are supported, each with its own currency, tax rate, phone format and payment methods, configured per branch rather than hardcoded to one market. If your country isn't covered yet, tell us — the list grows with demand.": "غالبًا نعم — تُدعم ٧٢ دولة، لكلٍّ عملتها ونسبة ضريبتها وصيغة هاتفها وطرق دفعها، تُضبط لكل فرع لا لسوق واحد. إن لم تكن دولتك مشمولة بعد، أخبرنا — القائمة تكبر مع الطلب.",
+    "What happens to my data if my phone is lost?": "ماذا يحدث لبياناتي إن فقدت هاتفي؟",
+    "Your shop data is backed up and synced, and sensitive exports are protected. Sign in on a new device and your customers, products and history are there — a lost phone is an inconvenience, not a lost business.": "بيانات محلك منسوخة احتياطيًا ومُزامَنة، والتصدير الحساس محمي. سجّل الدخول على جهاز جديد فتجد عملاءك ومنتجاتك وسجلك — فقدان الهاتف إزعاج، لا فقدان للعمل.",
+    "Who can see and change what in my shop?": "من يستطيع رؤية وتغيير ماذا في محلي؟",
+    "You control it. Owners, admins, managers and staff have separate permissions, sensitive actions require a manager PIN, and changes are audit-logged so you can always see who did what.": "أنت المتحكم. للمالك والمشرف والمدير والموظفين صلاحيات منفصلة، والإجراءات الحساسة تتطلب رمز PIN للمدير، وكل تغيير مسجل في سجل التدقيق فترى دائمًا من فعل ماذا.",
+    "Which languages does the app support?": "ما اللغات التي يدعمها التطبيق؟",
+    "বাংলা, English and العربية — the full app, including help and receipts, with a proper right-to-left layout for Arabic. Each staff member can use the language they are comfortable in.": "বাংলা وEnglish والعربية — التطبيق كاملًا بما فيه المساعدة والفواتير، مع تخطيط صحيح من اليمين لليسار للعربية. يستطيع كل موظف استخدام اللغة المريحة له.",
+    "How can I contact you quickly?": "كيف أتواصل معكم بسرعة؟",
+    "Message us on WhatsApp at": "راسلنا على واتساب",
+    "— ask about the free trial, pricing for your country, or setting up your shop, and we'll reply there. You can also follow product news and updates on our": "— اسأل عن التجربة المجانية أو أسعار دولتك أو إعداد محلك، وسنرد هناك. ويمكنك متابعة أخبار المنتج وتحديثاته على",
+    "Facebook page": "صفحة فيسبوك",
+    "Your next 14 days of trading could run on this.": "أيام عملك الأربعة عشر القادمة يمكن أن تسير على هذا.",
+    "Set up your shop, load your frames and lenses, and bill your first family order today — free, with everything switched on. Prefer to talk first? Message us on WhatsApp at +880 1811-018112.": "جهّز محلك، وحمّل إطاراتك وعدساتك، وفوتر أول طلب عائلة اليوم — مجانًا وكل شيء مفعّل. تفضّل الحديث أولًا؟ راسلنا على واتساب ‎+880 1811-018112‎.",
+    "Follow us on Facebook": "تابعنا على فيسبوك",
+    "WhatsApp: +880 1811-018112": "واتساب: ‎+880 1811-018112‎",
+    "Tap to start a WhatsApp chat — no need to save the number first.": "اضغط لبدء محادثة واتساب — لا حاجة لحفظ الرقم أولًا.",
+    "globalopticalpos.com — the point-of-sale platform for optical shops, worldwide. © 2026 Global Optical POS.": "globalopticalpos.com — منصة نقاط البيع لمحلات النظارات حول العالم. © ٢٠٢٦ Global Optical POS."
+  };
+  var TITLES = {
+    bn: "Global Optical POS — অপটিক্যাল দোকানের জন্য তৈরি POS",
+    en: "Global Optical POS — Point of Sale Built for Optical Shops",
+    ar: "Global Optical POS — نظام نقاط بيع لمحلات النظارات"
+  };
+  var nodes = [];
+  var walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, {
+    acceptNode: function (n) {
+      if (!n.nodeValue.trim()) return NodeFilter.FILTER_REJECT;
+      var el = n.parentElement;
+      while (el) {
+        if (el.classList && el.classList.contains('phone-screen')) return NodeFilter.FILTER_REJECT;
+        if (el.tagName === 'SCRIPT' || el.tagName === 'STYLE') return NodeFilter.FILTER_REJECT;
+        el = el.parentElement;
+      }
+      return NodeFilter.FILTER_ACCEPT;
+    }
+  });
+  var cur;
+  while ((cur = walker.nextNode())) {
+    var m = cur.nodeValue.match(/^(\s*)([\s\S]*?)(\s*)$/);
+    nodes.push({ node: cur, lead: m[1], text: m[2], trail: m[3] });
+  }
+  function setLang(lang) {
+    var dict = lang === 'bn' ? BN : lang === 'ar' ? AR : null;
+    nodes.forEach(function (it) {
+      it.node.nodeValue = it.lead + (dict && dict[it.text] ? dict[it.text] : it.text) + it.trail;
+    });
+    document.documentElement.lang = lang;
+    document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+    document.title = TITLES[lang];
+    var btns = document.querySelectorAll('.lang-toggle button');
+    btns.forEach(function (b) {
+      var on = b.getAttribute('data-lang') === lang;
+      b.classList.toggle('active', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  }
+  document.querySelectorAll('.lang-toggle button').forEach(function (b) {
+    b.addEventListener('click', function () { setLang(b.getAttribute('data-lang')); });
+  });
+  setLang('bn');
+})();
+
+    </script>
+  </body>
+</html>
