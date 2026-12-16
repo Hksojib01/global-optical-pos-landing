@@ -104,7 +104,7 @@
       .brand .mark svg { width: 100%; height: 100%; display: block; }
       .brand-text { display: flex; flex-direction: column; gap: 1px; }
       .brand-name { line-height: 1.15; }
-      .brand-slogan { font-family: "Manrope", "Noto Sans Bengali", sans-serif; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.02em; line-height: 1.25; color: var(--blue); }
+      .brand-slogan { font-family: "Manrope", "Noto Sans Bengali", sans-serif; font-size: 0.74rem; font-weight: 800; letter-spacing: 0.02em; line-height: 1.25; color: var(--blue-strong, #0d53b8); }
       .nav-links { display: flex; gap: 6px; margin-inline-start: auto; }
       .nav-links a { color: var(--ink-2); text-decoration: none; font-weight: 600; font-size: 0.95rem; padding: 10px 9px; border-radius: 10px; white-space: nowrap; }
       .nav-links a:hover { color: var(--ink); background: var(--surface-2); }
@@ -156,7 +156,7 @@
       .hero-art img { width: 100%; height: auto; }
 
       /* ---------- Sections ---------- */
-      section { padding: 84px 0; }
+      section { padding: 72px 0; }
       .section-head { max-width: 44rem; margin-bottom: 44px; }
       .section-head.center { margin-left: auto; margin-right: auto; text-align: center; }
       .section-head h2 { font-size: clamp(1.75rem, 3.4vw, 2.5rem); font-weight: 700; }
@@ -165,7 +165,7 @@
       .feature-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
       .feature {
         background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
-        padding: 28px 26px; box-shadow: var(--shadow-sm);
+        padding: 24px 24px; box-shadow: var(--shadow-sm);
       }
       .feature .icon {
         width: 50px; height: 50px; border-radius: 13px; background: var(--blue-soft);
@@ -210,7 +210,7 @@
 
       /* ---------- Pricing ---------- */
       .plans { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; max-width: 880px; margin: 0 auto; }
-      .plan { background: var(--surface); border: 1px solid var(--line); border-radius: 22px; padding: 34px 32px; box-shadow: var(--shadow-sm); }
+      .plan { display:flex; flex-direction:column; background: var(--surface); border: 1px solid var(--line); border-radius: 22px; padding: 34px 32px; box-shadow: var(--shadow-sm); }
       .plan.featured { border: 2px solid var(--blue); box-shadow: var(--shadow); }
       .plan .tag { display: inline-block; font-size: 0.8rem; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: var(--blue); background: var(--blue-soft); padding: 5px 12px; border-radius: 999px; margin-bottom: 16px; }
       .plan h3 { font-size: 1.35rem; margin-bottom: 6px; }
@@ -220,7 +220,7 @@
       .plan ul { list-style: none; margin: 22px 0 26px; padding: 0; display: grid; gap: 11px; }
       .plan ul li { display: flex; gap: 10px; align-items: flex-start; color: var(--ink-2); font-size: 0.97rem; }
       .plan ul svg { width: 18px; height: 18px; stroke: var(--teal); flex: none; margin-top: 3px; stroke-width: 2.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
-      .plan .btn { width: 100%; }
+      .plan ul { flex:1; } .plan .btn { width: 100%; margin-top:auto; }
       .plans-note { text-align: center; color: var(--muted); margin-top: 22px; font-size: 0.95rem; }
 
       /* ---------- FAQ ---------- */
@@ -267,7 +267,7 @@
       /* ---------- Price strip ---------- */
       .price-strip { margin-top: 28px; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 16px 20px; display: flex; flex-wrap: wrap; gap: 4px 14px; align-items: baseline; box-shadow: var(--shadow-sm); max-width: 34rem; }
       .price-strip strong { color: var(--blue); font-size: 1.06rem; }
-      .price-strip span { color: var(--ink-2); font-weight: 600; }
+      .price-strip span { color: var(--ink-2); font-weight: 600; unicode-bidi: plaintext; } [dir=rtl] .price-strip { direction: rtl; } [dir=rtl] .price-strip span { direction: rtl; }
 
       /* ---------- Phone screenshot ---------- */
       .phone-wrap { display: grid; justify-items: center; gap: 14px; }
@@ -334,7 +334,7 @@
         .nav { gap: 10px; }
         .brand { font-size: 0.9rem; gap: 8px; }
         .brand .mark { width: 36px; height: 36px; border-radius: 10px; }
-        .brand-slogan { font-size: 0.6rem; }
+        .brand-slogan { font-size: 0.7rem; } .brand .mark { box-shadow: 0 4px 14px rgba(7,30,58,.45), 0 0 0 1px rgba(7,30,58,.35); }
         .lang-toggle { margin-inline-start: auto; }
         .lang-toggle button { padding: 5px 8px; font-size: 0.8rem; }
         .wrap { padding: 0 16px; }
@@ -775,6 +775,8 @@
             <a href="#pricing">Pricing</a>
             <a href="#faq">FAQ</a>
             <a href="#contact">Contact</a>
+            <a href="https://optical-pos.lovable.app/privacy">Privacy</a>
+            <a href="https://optical-pos.lovable.app/terms">Terms</a>
           </div>
         </div>
         <div class="footer-contact">
@@ -809,6 +811,8 @@
 (function () {
   var BN = {
     "Clear Vision, Smart Business": "স্মার্ট চশমা, স্মার্ট হিসাব",
+    "Privacy": "গোপনীয়তা",
+    "Terms": "শর্তাবলি",
     "Features": "ফিচার",
     "How it works": "কীভাবে কাজ করে",
     "Global-ready": "৭২ দেশে চলে",
@@ -927,6 +931,9 @@
     "globalopticalpos.com — the point-of-sale platform for optical shops, worldwide. © 2026 Global Optical POS.": "globalopticalpos.com — সারা বিশ্বের অপটিক্যাল দোকানের পয়েন্ট-অব-সেল প্ল্যাটফর্ম। © ২০২৬ Global Optical POS।"
   };
   var AR = {
+    "Clear Vision, Smart Business": "رؤية واضحة، عمل ذكي",
+    "Privacy": "الخصوصية",
+    "Terms": "الشروط",
     "Features": "المزايا",
     "How it works": "كيف يعمل",
     "Global-ready": "٧٢ دولة",
