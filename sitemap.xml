@@ -3,9 +3,33 @@
   <url>
     <loc>https://globalopticalpos.com/</loc>
     <lastmod>2026-12-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="bn" href="https://globalopticalpos.com/?lang=bn"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://globalopticalpos.com/?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://globalopticalpos.com/?lang=ar"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://globalopticalpos.com/bn/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://globalopticalpos.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://globalopticalpos.com/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://globalopticalpos.com/"/>
+  </url>
+  <url>
+    <loc>https://globalopticalpos.com/bn/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://globalopticalpos.com/bn/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://globalopticalpos.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://globalopticalpos.com/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://globalopticalpos.com/"/>
+  </url>
+  <url>
+    <loc>https://globalopticalpos.com/en/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://globalopticalpos.com/bn/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://globalopticalpos.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://globalopticalpos.com/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://globalopticalpos.com/"/>
+  </url>
+  <url>
+    <loc>https://globalopticalpos.com/ar/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://globalopticalpos.com/bn/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://globalopticalpos.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://globalopticalpos.com/ar/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://globalopticalpos.com/"/>
   </url>
 </urlset>
