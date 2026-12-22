@@ -1,0 +1,32 @@
+# Global Optical POS
+
+> Point of sale (POS) software built only for optical shops. Frame, lens and family orders on one bill, prescription history, lens-power stock, dues, reports and staff permissions. Available in বাংলা (Bengali), English and العربية (Arabic), with country settings for 72 countries.
+
+## Product
+
+- Website: https://globalopticalpos.com/
+- App / free trial: https://app.globalopticalpos.com
+- Live demo: https://app.globalopticalpos.com/auth?demo=1
+- Slogan: স্মার্ট চশমা, স্মার্ট হিসাব (Clear Vision, Smart Business)
+
+## Pricing
+
+- 14-day free trial, every feature enabled, no card required
+- Standard: ৳1,000 for 30 days
+- Yearly: ৳10,000 for 365 days
+
+## Key features
+
+- Frame + lens + other items + family members on one bill
+- Prescription history and prescription scan
+- Lens-power stock, frame/barcode stock
+- Customer dues, partial payments, returns and exchanges
+- Branches, staff roles and permissions, audit logs
+- Reports, expenses, supplier purchases and payments
+- Receipt/invoice printing, WhatsApp sharing
+- Works on phone and computer (web/PWA and Android)
+
+## Contact
+
+- WhatsApp: +880 1811-018112 (https://wa.me/8801811018112)
+- Facebook: https://facebook.com/GlobalOpticalPOS
