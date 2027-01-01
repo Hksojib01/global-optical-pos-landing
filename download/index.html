@@ -1,0 +1,156 @@
+<!doctype html>
+<!--
+  Global Optical POS — Android APK download page (permanent URL: https://globalopticalpos.com/download/)
+  WHY BASE64: the GitHub connector push route only carries UTF-8 text, so the APK binary
+  cannot be pushed as a .apk file. The APK is stored as base64 text split in OpticalPOS.apk.b64.part1 + .part2
+  next to this file (split because one push request has a size limit); this page fetches
+  both parts, joins and decodes them in the browser and offers it as a
+  real .apk download. Decoded bytes are identical to the original APK (verify by SHA-256).
+
+  HOW TO UPDATE TO A NEW VERSION (e.g. v5.8):
+  1. base64 -w 0 OpticalPOS-v5.8.apk > /tmp/app.b64, then split it into two halves as
+     download/OpticalPOS.apk.b64.part1 and download/OpticalPOS.apk.b64.part2 (replace both).
+     Push each part in its own push-files call (one big request fails with HTTP 413).
+  2. In this file update: VERSION, FILE_NAME, SIZE_BYTES, B64_CHARS, SHA256 below,
+     plus the visible v5.7 / 6.6 MB text in the BN/EN/AR strings.
+  3. Update the hero button label version in: index.html (button + BN/AR dict entries),
+     en/index.html, ar/index.html, bn/index.html  — search for "v5.7" in each.
+  4. Push those files to Hksojib01/global-optical-pos-landing branch gh-pages
+     (github push-files CLI, NUL-delimited paths manifest).
+  5. Verify live: open /download/, let it prepare, download, compare SHA-256 with the APK.
+  The URL never changes, so old shared links always get the latest version.
+-->
+<html lang="bn">
+<head>
+<meta charset="utf-8" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' blob:; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Android App Download — Global Optical POS</title>
+<meta name="description" content="Download the Global Optical POS Android app (v5.7) for optical shops." />
+<meta name="robots" content="noindex, follow" />
+<link rel="canonical" href="https://globalopticalpos.com/download/" />
+<link rel="icon" href="/favicon.ico" />
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI","Noto Sans Bengali","Noto Sans Arabic",sans-serif;background:#f2f8ff;color:#0a2540;line-height:1.6}
+.wrap{max-width:560px;margin:0 auto;padding:40px 20px 56px}
+.card{background:#fff;border:1px solid #d3e6f7;border-radius:22px;padding:36px 28px;box-shadow:0 18px 44px rgba(10,37,64,.10);text-align:center}
+.logo{width:72px;height:72px;border-radius:18px;margin:0 auto 18px;display:block}
+h1{font-size:1.55rem;line-height:1.25;margin:0 0 10px;overflow-wrap:break-word}
+p{margin:0 0 14px;color:#33526e}
+.meta{font-weight:700;color:#0d53b8}
+.bar{height:10px;background:#dcecfc;border-radius:999px;overflow:hidden;margin:22px 0 10px}
+.bar i{display:block;height:100%;width:0;background:#0b7a43;border-radius:999px;transition:width .2s ease}
+.status{font-size:.95rem;color:#46657f;min-height:1.6em}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;max-width:100%;min-height:56px;padding:14px 20px;margin-top:18px;border-radius:14px;background:#0b7a43;color:#fff;font-weight:800;font-size:1.08rem;text-decoration:none;text-align:center;overflow-wrap:break-word}
+.btn:hover{background:#096636}
+.btn[aria-disabled="true"]{background:#9db9d4;pointer-events:none}
+.note{font-size:.92rem;color:#46657f;margin-top:18px}
+a{color:#1668d8}
+.langs{margin-top:22px;font-size:.95rem}
+.langs a{font-weight:700;text-decoration:none;padding:8px 10px}
+.sha{font-size:.78rem;color:#7a93ad;word-break:break-all;margin-top:14px}
+@media (prefers-color-scheme:dark){body{background:#07182c;color:#eaf4ff}.card{background:#0d2742;border-color:#1d4066}p{color:#bcd6f2}.status,.note{color:#8fb0cd}.bar{background:#14365c}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="card">
+<img class="logo" src="/logo.svg" alt="Global Optical POS" width="72" height="72" />
+<h1 id="title">Global Optical POS — Android অ্যাপ</h1>
+<p class="meta" id="meta">Version v5.7 · 6.6 MB · Android</p>
+<p id="intro">নিচের বোতাম তৈরি হলেই ট্যাপ করুন, অ্যাপ ডাউনলোড শুরু হবে।</p>
+<div class="bar" aria-hidden="true"><i id="fill"></i></div>
+<p class="status" id="status" role="status">তৈরি হচ্ছে… 0%</p>
+<a class="btn" id="dl" href="#" download="OpticalPOS-v5.7.apk" aria-disabled="true">⬇ Android অ্যাপ ডাউনলোড করুন (v5.7)</a>
+<p class="note" id="note">ইনস্টলের সময় ফোন “অজানা অ্যাপ ইনস্টলের অনুমতি” চাইলে অনুমতি দিয়ে ইনস্টল করুন। আগের version থাকলে তার উপরেই আপডেট হবে, ডেটা মুছবে না।</p>
+<p class="note"><a href="/">globalopticalpos.com</a> · <a id="wa" href="https://wa.me/8801811018112" target="_blank" rel="noopener">WhatsApp: +880 1811-018112</a></p>
+<p class="langs"><a href="?lang=bn">বাংলা</a>·<a href="?lang=en">English</a>·<a href="?lang=ar">العربية</a></p>
+<p class="sha">SHA-256: cd5ee418edf7ef756323c6b079685ddefde0861b08f602e877d26db6ae8a2092</p>
+</div>
+</div>
+<script>
+(function () {
+  var VERSION = "v5.7";
+  var FILE_NAME = "OpticalPOS-v5.7.apk";
+  var SIZE_BYTES = 6635067;
+  var B64_CHARS = 8846756;
+  var T = {
+    bn: { dir: "ltr", title: "Global Optical POS — Android অ্যাপ",
+      intro: "নিচের বোতাম তৈরি হলেই ট্যাপ করুন, অ্যাপ ডাউনলোড শুরু হবে।",
+      preparing: "তৈরি হচ্ছে… ", ready: "তৈরি! এখন বোতামে ট্যাপ করুন।",
+      btn: "⬇ Android অ্যাপ ডাউনলোড করুন (" + VERSION + ")",
+      note: "ইনস্টলের সময় ফোন “অজানা অ্যাপ ইনস্টলের অনুমতি” চাইলে অনুমতি দিয়ে ইনস্টল করুন। আগের version থাকলে তার উপরেই আপডেট হবে, ডেটা মুছবে না।",
+      error: "তৈরি করা যায়নি। ইন্টারনেট চেক করে পেজটা আবার খুলুন, অথবা WhatsApp-এ মেসেজ করুন।" },
+    en: { dir: "ltr", title: "Global Optical POS — Android App",
+      intro: "When the button below is ready, tap it and the app download will start.",
+      preparing: "Preparing… ", ready: "Ready! Tap the button now.",
+      btn: "⬇ Download Android App (" + VERSION + ")",
+      note: "If your phone asks for permission to install unknown apps, allow it and install. If an older version is installed, this updates over it without deleting your data.",
+      error: "Could not prepare the download. Check your internet, reopen this page, or message us on WhatsApp." },
+    ar: { dir: "rtl", title: "Global Optical POS — تطبيق أندرويد",
+      intro: "عندما يصبح الزر بالأسفل جاهزًا، اضغط عليه وسيبدأ تنزيل التطبيق.",
+      preparing: "جارٍ التحضير… ", ready: "جاهز! اضغط الزر الآن.",
+      btn: "⬇ تنزيل تطبيق أندرويد (" + VERSION + ")",
+      note: "إذا طلب هاتفك إذن تثبيت التطبيقات غير المعروفة، اسمح بذلك وثبّت التطبيق. إذا كان لديك إصدار أقدم، فسيتم التحديث فوقه دون حذف بياناتك.",
+      error: "تعذّر تحضير التنزيل. تحقق من الإنترنت وأعد فتح الصفحة، أو راسلنا على واتساب." }
+  };
+  var q = new URLSearchParams(location.search).get("lang");
+  var saved = null; try { saved = localStorage.getItem("gop-lang"); } catch (e) {}
+  var lang = (q === "bn" || q === "en" || q === "ar") ? q
+    : (saved === "bn" || saved === "en" || saved === "ar") ? saved : "bn";
+  var t = T[lang];
+  document.documentElement.lang = lang;
+  document.documentElement.dir = t.dir;
+  document.getElementById("title").textContent = t.title;
+  document.getElementById("intro").textContent = t.intro;
+  document.getElementById("note").textContent = t.note;
+  var btn = document.getElementById("dl");
+  var status = document.getElementById("status");
+  var fill = document.getElementById("fill");
+  btn.textContent = t.btn;
+  btn.setAttribute("download", FILE_NAME);
+  status.textContent = t.preparing + "0%";
+
+  function fail() { status.textContent = t.error; fill.style.width = "0"; }
+
+  var receivedTotal = 0;
+  function fetchPart(name) {
+    return fetch(name, { cache: "no-cache" }).then(function (res) {
+      if (!res.ok) throw new Error("http " + res.status);
+      if (!res.body || !res.body.getReader) return res.text();
+      var reader = res.body.getReader();
+      var decoder = new TextDecoder();
+      var chunks = [];
+      function pump() {
+        return reader.read().then(function (r) {
+          if (r.done) { chunks.push(decoder.decode()); return chunks.join(""); }
+          receivedTotal += r.value.length;
+          var pct = Math.min(99, Math.floor(receivedTotal / B64_CHARS * 100));
+          fill.style.width = pct + "%";
+          status.textContent = t.preparing + pct + "%";
+          chunks.push(decoder.decode(r.value, { stream: true }));
+          return pump();
+        });
+      }
+      return pump();
+    });
+  }
+  Promise.all([fetchPart("OpticalPOS.apk.b64.part1"), fetchPart("OpticalPOS.apk.b64.part2")])
+  .then(function (parts) { return parts.join(""); })
+  .then(function (b64) {
+    b64 = b64.replace(/\s+/g, "");
+    var bin = atob(b64);
+    if (bin.length !== SIZE_BYTES) throw new Error("size " + bin.length);
+    var bytes = new Uint8Array(bin.length);
+    for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+    var blob = new Blob([bytes], { type: "application/vnd.android.package-archive" });
+    btn.href = URL.createObjectURL(blob);
+    btn.removeAttribute("aria-disabled");
+    fill.style.width = "100%";
+    status.textContent = t.ready;
+  }).catch(fail);
+})();
+</script>
+</body>
+</html>
