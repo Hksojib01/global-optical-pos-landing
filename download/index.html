@@ -7,14 +7,14 @@
   both parts, joins and decodes them in the browser and offers it as a
   real .apk download. Decoded bytes are identical to the original APK (verify by SHA-256).
 
-  HOW TO UPDATE TO A NEW VERSION (e.g. v5.8):
-  1. base64 -w 0 OpticalPOS-v5.8.apk > /tmp/app.b64, then split it into two halves as
+  HOW TO UPDATE TO A NEW VERSION (e.g. v5.9):
+  1. base64 -w 0 OpticalPOS-v5.9.apk > /tmp/app.b64, then split it into two halves as
      download/OpticalPOS.apk.b64.part1 and download/OpticalPOS.apk.b64.part2 (replace both).
      Push each part in its own push-files call (one big request fails with HTTP 413).
   2. In this file update: VERSION, FILE_NAME, SIZE_BYTES, B64_CHARS, SHA256 below,
-     plus the visible v5.7 / 6.6 MB text in the BN/EN/AR strings.
+     plus the visible v5.8 / 6.6 MB text in the BN/EN/AR strings.
   3. Update the hero button label version in: index.html (button + BN/AR dict entries),
-     en/index.html, ar/index.html, bn/index.html  — search for "v5.7" in each.
+     en/index.html, ar/index.html, bn/index.html  — search for "v5.8" in each.
   4. Push those files to Hksojib01/global-optical-pos-landing branch gh-pages
      (github push-files CLI, NUL-delimited paths manifest).
   5. Verify live: open /download/, let it prepare, download, compare SHA-256 with the APK.
@@ -26,7 +26,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self' blob:; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Android App Download — Global Optical POS</title>
-<meta name="description" content="Download the Global Optical POS Android app (v5.7) for optical shops." />
+<meta name="description" content="Download the Global Optical POS Android app (v5.8) for optical shops." />
 <meta name="robots" content="noindex, follow" />
 <link rel="canonical" href="https://globalopticalpos.com/download/" />
 <link rel="icon" href="/favicon.ico" />
@@ -58,23 +58,23 @@ a{color:#1668d8}
 <div class="card">
 <img class="logo" src="/logo.svg" alt="Global Optical POS" width="72" height="72" />
 <h1 id="title">Global Optical POS — Android অ্যাপ</h1>
-<p class="meta" id="meta">Version v5.7 · 6.6 MB · Android</p>
+<p class="meta" id="meta">Version v5.8 · 6.6 MB · Android</p>
 <p id="intro">নিচের বোতাম তৈরি হলেই ট্যাপ করুন, অ্যাপ ডাউনলোড শুরু হবে।</p>
 <div class="bar" aria-hidden="true"><i id="fill"></i></div>
 <p class="status" id="status" role="status">তৈরি হচ্ছে… 0%</p>
-<a class="btn" id="dl" href="#" download="OpticalPOS-v5.7.apk" aria-disabled="true">⬇ Android অ্যাপ ডাউনলোড করুন (v5.7)</a>
+<a class="btn" id="dl" href="#" download="OpticalPOS-v5.8.apk" aria-disabled="true">⬇ Android অ্যাপ ডাউনলোড করুন (v5.8)</a>
 <p class="note" id="note">ইনস্টলের সময় ফোন “অজানা অ্যাপ ইনস্টলের অনুমতি” চাইলে অনুমতি দিয়ে ইনস্টল করুন। আগের version থাকলে তার উপরেই আপডেট হবে, ডেটা মুছবে না।</p>
 <p class="note"><a href="/">globalopticalpos.com</a> · <a id="wa" href="https://wa.me/8801811018112" target="_blank" rel="noopener">WhatsApp: +880 1811-018112</a></p>
 <p class="langs"><a href="?lang=bn">বাংলা</a>·<a href="?lang=en">English</a>·<a href="?lang=ar">العربية</a></p>
-<p class="sha">SHA-256: cd5ee418edf7ef756323c6b079685ddefde0861b08f602e877d26db6ae8a2092</p>
+<p class="sha">SHA-256: 1cf25affe70ee1c07ccbd1b6090e4712ec0f1bcc97c1b98c7a7fbfbf8128fbf6</p>
 </div>
 </div>
 <script>
 (function () {
-  var VERSION = "v5.7";
-  var FILE_NAME = "OpticalPOS-v5.7.apk";
-  var SIZE_BYTES = 6635067;
-  var B64_CHARS = 8846756;
+  var VERSION = "v5.8";
+  var FILE_NAME = "OpticalPOS-v5.8.apk";
+  var SIZE_BYTES = 6639298;
+  var B64_CHARS = 8852400;
   var T = {
     bn: { dir: "ltr", title: "Global Optical POS — Android অ্যাপ",
       intro: "নিচের বোতাম তৈরি হলেই ট্যাপ করুন, অ্যাপ ডাউনলোড শুরু হবে।",
